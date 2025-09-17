@@ -8,6 +8,7 @@ import org.jrimum.texgit.type.component.Fillers;
 import org.jrimum.texgit.type.component.FixedField;
 import org.jrimum.utilix.Exceptions;
 import org.jrimum.utilix.Objects;
+import org.jrimum.utilix.text.Format;
 
 /**
  * <p>
@@ -94,7 +95,7 @@ class CLBancoSantander extends AbstractCLSantander implements CampoLivre {
 	/**
 	 * 
 	 */
-	private static final Integer FIELDS_LENGTH = 6;
+	private static final Integer FIELDS_LENGTH = 5; // reduzi de 6 pra 5 pq tirei o DV do codigo do beneficiario
 
 	/**
 	 * Constante informada no manual.
@@ -129,11 +130,11 @@ class CLBancoSantander extends AbstractCLSantander implements CampoLivre {
 		nossoNumero.append(titulo.getDigitoDoNossoNumero());
 
 		this.add(new FixedField<Integer>(CONSTANTE, 1));
-		this.add(new FixedField<Integer>(conta.getNumeroDaConta().getCodigoDaConta(), 6, Fillers.ZERO_LEFT));
-		this.add(new FixedField<String>(conta.getNumeroDaConta().getDigitoDaConta(), 1));
+		this.add(new FixedField<Integer>(conta.getNumeroDaConta().getCodigoDaConta(), 7, Fillers.ZERO_LEFT)); // vai ser forçado aqui o codigo do beneficiario ao invez da conta, aumentei de 6 pra 7 pq comentei o dv
+//		this.add(new FixedField<String>(conta.getNumeroDaConta().getDigitoDaConta(), 1)); // codigo do beneficiario nao tem DV
 		
 		this.add(new FixedField<String>(nossoNumero.toString(), 13, Fillers.ZERO_LEFT));
-
+                
 		// IOF – Seguradoras
 
 		if (titulo.hasParametrosBancarios()
