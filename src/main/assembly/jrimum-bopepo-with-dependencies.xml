@@ -13,7 +13,7 @@
 			<useProjectArtifact>true</useProjectArtifact>
 			<unpack>true</unpack>
 			<excludes>
-				<exclude>commons-lang:commons-lang</exclude>
+				<exclude>org.apache.commons:commons-lang3</exclude>
 				<exclude>log4j:log4j</exclude>
 				<exclude>com.lowagie:itext</exclude>
 			</excludes>
