@@ -59,11 +59,11 @@ public class PDFs{
 	 * Muda um input field para uma imgem com as dimensões e possição do field.
 	 * </p>
 	 * 
-	 * @param stamper
-	 * @param positions
-	 * @param image
-	 * @return rectanglePDF
-	 * @throws DocumentException
+	 * @param stamper - Estamper do PDF
+	 * @param positions - Posições do campo
+	 * @param image - Imagem a ser colocada no campo
+	 * @return rectanglePDF - Retângulo representando o campo
+	 * @throws DocumentException - Caso ocorra algum erro durante a operação
 	 * 
 	 * @since 0.2
 	 */
@@ -80,11 +80,11 @@ public class PDFs{
 	 * Muda um input field para uma imgem com as dimensões e possição do field.
 	 * </p>
 	 * 
-	 * @param stamper
-	 * @param rect
-	 * @param image
-	 * @return rectanglePDF
-	 * @throws DocumentException
+	 * @param stamper - Estamper do PDF
+	 * @param rect - Retângulo representando o campo
+	 * @param image - Imagem a ser colocada no campo
+	 * @return rectanglePDF - Retângulo representando o campo
+	 * @throws DocumentException - Caso ocorra algum erro durante a operação
 	 * 
 	 * @since 0.2
 	 */

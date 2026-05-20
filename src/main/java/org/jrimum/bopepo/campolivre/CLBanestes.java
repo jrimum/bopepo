@@ -47,47 +47,46 @@ import org.jrimum.vallia.digitoverificador.TipoDeModulo;
  * se enquadra no conceito de cobrança registrada, sendo diferenciada pelo código
  * da carteira.
  * </p>
- * 
- * <p>
- * Layout:<br />
- * <div align="center">
- * <p align="center">
- * <font face="Arial">Cobrança Normal - CAMPO LIVRE - Chave ASBACE</font>
+ *
+ * Layout:<br>
+ * <div  style="text-align: center;">
+ * <p  style="text-align: center;">
+ * <span style="font-family: Arial;">Cobrança Normal - CAMPO LIVRE - Chave ASBACE</span>
  * </p>
  * 
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" >
+ * collapse;border: 1px solid #111111;" >
+ * <caption>Campo Livre do Banco Banestes para Cobrança sem Registro</caption>
  * <tr>
- * <td align="center" bgcolor="#C0C0C0"><strong><font face="Arial">Posição</font></strong></td>
- * <td bgcolor="#C0C0C0"><strong><font face="Arial">Campo Livre No Código De
- * Barras (20 a 44)</font></strong></td>
+ * <td  style="text-align: center; background-color: #C0C0C0;"><strong><span style="font-family: Arial;">Posição</span></strong></td>
+ * <td style="background-color: #C0C0C0;"><strong><span style="font-family: Arial;">Campo Livre No Código De
+ * Barras (20 a 44)</span></strong></td>
  * <tr>
- * <td align="center"><font face="Arial">20 a 27</font></td>
- * <td><font face="Arial">Nosso Número (sem os dois dígitos)</font></td>
+ * <td  style="text-align: center;"><span style="font-family: Arial;">20 a 27</span></td>
+ * <td><span style="font-family: Arial;">Nosso Número (sem os dois dígitos)</span></td>
  * 
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">28 a 38</font></td>
- * <td><font face="Arial">Conta Corrente</font></td>
+ * <td  style="text-align: center;"><span style="font-family: Arial;">28 a 38</span></td>
+ * <td><span style="font-family: Arial;">Conta Corrente</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">39 a 39</font></td>
+ * <td  style="text-align: center;"><span style="font-family: Arial;">39 a 39</span></td>
  * 
- * <td><font face="Arial">Produto = 2-Sem registro; 3-Caucionada; 4,5,6 e 7-Cobrança com registro</font></td>
- * </tr>
- * 
- * <tr>
- * <td align="center"><font face="Arial">40 a 42</font></td>
- * <td><font face="Arial">Constante = "021" Código do BANESTES </font></td>
+ * <td><span style="font-family: Arial;">Produto = 2-Sem registro; 3-Caucionada; 4,5,6 e 7-Cobrança com registro</span></td>
  * </tr>
  * 
  * <tr>
- * <td align="center"><font face="Arial">43 a 44</font></td>
- * <td><font face="Arial">Duplo Dígito referente às posições 20 a 42</font></td>
+ * <td  style="text-align: center;"><span style="font-family: Arial;">40 a 42</span></td>
+ * <td><span style="font-family: Arial;">Constante = "021" Código do BANESTES </span></td>
+ * </tr>
+ * 
+ * <tr>
+ * <td  style="text-align: center;"><span style="font-family: Arial;">43 a 44</span></td>
+ * <td><span style="font-family: Arial;">Duplo Dígito referente às posições 20 a 42</span></td>
  * </tr>
  * 
  * </table> </div>
- * </p>
  * 
  * @author <a href="http://gilmatryx.googlepages.com/">Gilmar P.S.L.</a>
  * @author <a href="mailto:misaelbarreto@gmail.com">Misael Barreto</a>
@@ -191,7 +190,7 @@ class CLBanestes extends AbstractCLBanestes {
 	/**
 	 * Calcula o primeiro dígito verificador.
 	 * 
-	 * @param fields 
+	 * @param fields String contendo os campos do campo livre (Chave ASBACE) da posição 0 à 23 para cálculo do dígito verificador.
 	 * 
 	 * @return O primeiro dígito verificador dos dois existentes na chave ASBACE (Campo livre).
 	 */

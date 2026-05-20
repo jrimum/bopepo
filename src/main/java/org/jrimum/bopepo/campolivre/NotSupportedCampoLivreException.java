@@ -60,8 +60,8 @@ public class NotSupportedCampoLivreException extends CampoLivreException {
 	}
 
 	/**
-	 * @param message
-	 * @param cause
+	 * @param message Mensagem de erro que descreve a exceção.
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public NotSupportedCampoLivreException(String message, Throwable cause) {
 		super(message, cause);
@@ -69,7 +69,7 @@ public class NotSupportedCampoLivreException extends CampoLivreException {
 	}
 
 	/**
-	 * @param message
+	 * @param message Mensagem de erro que descreve a exceção.
 	 */
 	public NotSupportedCampoLivreException(String message) {
 		super(message);
@@ -77,7 +77,7 @@ public class NotSupportedCampoLivreException extends CampoLivreException {
 	}
 
 	/**
-	 * @param cause
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public NotSupportedCampoLivreException(Throwable cause) {
 		super(cause);

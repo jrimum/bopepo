@@ -44,11 +44,10 @@ import org.jrimum.utilix.Exceptions;
  * 106, 107, 122, 142, 143, 195, 196 ou 198.
  * </p>
  * 
- * <p>
  * <h2>Layout do Banco Itaú para o campo livre ESPECIAL</h2>
- * <pre>
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" id="campolivre">
+ * collapse; border: 1px solid #111111;" id="campolivre">
+ * <caption>Campo Livre do Banco Itaú para Cobrança sem Registro - Carteiras Especiais</caption>
  * <thead>
  * <tr>
  * <th>Posição</th>
@@ -97,8 +96,6 @@ import org.jrimum.utilix.Exceptions;
  * </tr>
  * </tbody>
  * </table>
- * <pre>
- * </p>
  * 
  * @author <a href="mailto:romulomail@gmail.com">Rômulo Augusto</a>
  * 
@@ -150,11 +147,11 @@ class CLItauComCarteirasEspeciais extends AbstractCLItau {
 	 * código da carteira, do nosso número, do número do documento e do código
 	 * da conta.
 	 * 
-	 * @param codigoDaCarteira
-	 * @param nossoNumero
-	 * @param numeroDoDocumento
-	 * @param codigoDaConta
-	 * @return Integer digito
+	 * @param codigoDaCarteira código da carteira
+	 * @param nossoNumero nosso número
+	 * @param numeroDoDocumento número do documento
+	 * @param codigoDaConta código da conta
+	 * @return Integer dígito
 	 * 
 	 * @since 0.2
 	 */

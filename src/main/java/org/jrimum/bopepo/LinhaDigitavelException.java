@@ -64,8 +64,8 @@ public class LinhaDigitavelException extends RuntimeException {
 	}
 
 	/**
-	 * @param message
-	 * @param cause
+	 * @param message Mensagem de erro que descreve a exceção.
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public LinhaDigitavelException(String message, Throwable cause) {
 		super(message, cause);
@@ -73,7 +73,7 @@ public class LinhaDigitavelException extends RuntimeException {
 	}
 
 	/**
-	 * @param message
+	 * @param message Mensagem de erro que descreve a exceção.
 	 */
 	public LinhaDigitavelException(String message) {
 		super(message);
@@ -81,7 +81,7 @@ public class LinhaDigitavelException extends RuntimeException {
 	}
 
 	/**
-	 * @param cause
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public LinhaDigitavelException(Throwable cause) {
 		super(cause);

@@ -15,8 +15,9 @@ import org.jrimum.utilix.Objects;
  * - SICOB, deve seguir esta forma:
  * </p>
  * 
- * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="campolivre">
- * <thead bgcolor="#DEDEDE">
+ * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #111111;" width="100%" id="campolivre">
+ * <caption>Campo Livre do Banco Caixa Econômica Federal para Cobrança Simples, Rápida e Sem Registro - SICOB</caption>
+ * <thead style="background-color: #DEDEDE;">
  * <tr>
  * <th>Posição</th>
  * <th>Tamanho</th>
@@ -34,9 +35,9 @@ import org.jrimum.utilix.Objects;
  * Nosso Número no padrão de uma das
  * três cobranças (simples, rápida ou sem registro)
  * 
- * <p>Exemplos:<br/>
- * Cobrança Simples - Nosso número inicia com 3. Ex: Carteira 11<br/>
- * Cobrança Rápida - Nosso número inicia com 9. Ex: Carteira 12 <br/>
+ * <p>Exemplos:<br>
+ * Cobrança Simples - Nosso número inicia com 3. Ex: Carteira 11<br>
+ * Cobrança Rápida - Nosso número inicia com 9. Ex: Carteira 12 <br>
  * Cobrança Sem Registro - Nosso número inicia com 80, 81 ou 82. Ex: Carteira 14.
  * </p>
  * 
@@ -143,6 +144,7 @@ class CLCaixaEconomicaFederalSICOBNossoNumero10 extends AbstractCLCaixaEconomica
 	 * 
 	 * <p>
 	 * Padrões aceitos de 10 dígitos:
+	 * </p>
 	 * <ul>
 	 * <li>3NNNNNNNNN (a ser validado com os colegas da Neogrid)</li>
 	 * <li>9NNNNNNNNN</li>
@@ -150,7 +152,6 @@ class CLCaixaEconomicaFederalSICOBNossoNumero10 extends AbstractCLCaixaEconomica
 	 * <li>81NNNNNNNN</li>
 	 * <li>82NNNNNNNN</li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param nn
 	 *            - Nosso Número

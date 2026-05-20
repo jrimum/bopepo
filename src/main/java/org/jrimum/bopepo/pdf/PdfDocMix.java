@@ -134,7 +134,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param template
+	 * @param template - Template a ser utilizado
 	 * 
 	 * @since 0.2
 	 * 
@@ -151,7 +151,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param templateUrl
+	 * @param templateUrl - URL do arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -168,7 +168,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param templateInput
+	 * @param templateInput - Stream contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -185,7 +185,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param templatePath
+	 * @param templatePath - Caminho do arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -202,7 +202,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param templateFile
+	 * @param templateFile - Arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -232,7 +232,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param template
+	 * @param template - Template a ser utilizado
 	 * 
 	 * @since 0.2
 	 * 
@@ -253,7 +253,7 @@ public class PdfDocMix {
 	 * documento.
 	 * 
 	 * @param templateUrl
-	 * 
+	 *            - URL do arquivo contendo o template
 	 * @since 0.2
 	 * 
 	 * @return Esta instância após a operação
@@ -273,6 +273,7 @@ public class PdfDocMix {
 	 * documento.
 	 * 
 	 * @param templateInput
+	 *            - Stream contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -292,7 +293,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param templatePath
+	 * @param templatePath - Caminho do arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -312,7 +313,7 @@ public class PdfDocMix {
 	 * Cria uma instância com o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param templateFile
+	 * @param templateFile - Arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -333,7 +334,7 @@ public class PdfDocMix {
 	 * documento.
 	 * 
 	 * @param template
-	 * 
+	 *            - Template a ser utilizado
 	 * @since 0.2
 	 * 
 	 * @return Esta instância após a operação
@@ -353,6 +354,7 @@ public class PdfDocMix {
 	 * documento.
 	 * 
 	 * @param templateUrl
+	 *            - URL do arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -373,6 +375,7 @@ public class PdfDocMix {
 	 * documento.
 	 * 
 	 * @param templateInput
+	 *            - Stream contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -393,6 +396,7 @@ public class PdfDocMix {
 	 * documento.
 	 * 
 	 * @param templatePath
+	 *            - Caminho do arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -412,7 +416,7 @@ public class PdfDocMix {
 	 * Define o template que será utilizado para construir o
 	 * documento.
 	 * 
-	 * @param templateFile
+	 * @param templateFile - Arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -599,7 +603,7 @@ public class PdfDocMix {
 	/**
 	 * Define o Título do documento.
 	 * 
-	 * @param title
+	 * @param title Título do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -611,7 +615,7 @@ public class PdfDocMix {
 	/**
 	 * Define o Autor do documento.
 	 * 
-	 * @param author
+	 * @param author Autor do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -623,7 +627,7 @@ public class PdfDocMix {
 	/**
 	 * Define o Assunto do documento.
 	 * 
-	 * @param subject
+	 * @param subject Assunto do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -635,7 +639,7 @@ public class PdfDocMix {
 	/**
 	 * Define as Palavras-chave do documento.
 	 * 
-	 * @param keywords
+	 * @param keywords Palavras-chave do documentos
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -647,7 +651,7 @@ public class PdfDocMix {
 	/**
 	 * Define o Software/Ferramenta de criação do documento.
 	 * 
-	 * @param creator
+	 * @param creator Software/Ferramenta de criação do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -701,7 +705,7 @@ public class PdfDocMix {
 	 * Caso não seja informada uma opção, prevalece a definição do template PDF.
 	 * </p>
 	 * 
-	 * @param option
+	 * @param option Escolha por exibição do título do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -865,7 +869,7 @@ public class PdfDocMix {
 	/**
 	 * Define o template que será utilizado para construir o documento.
 	 * 
-	 * @param template
+	 * @param template - Template a ser utilizado
 	 * 
 	 * @return Esta instância após a operação
 	 * 
@@ -880,8 +884,7 @@ public class PdfDocMix {
 	/**
 	 * Define o template que será utilizado para construir o documento.
 	 * 
-	 * @param templateUrl
-	 * 
+	 * @param templateUrl - URL do arquivo contendo o template
 	 * @return Esta instância após a operação
 	 * 
 	 * @since 0.2
@@ -899,7 +902,7 @@ public class PdfDocMix {
 	/**
 	 * Define o template que será utilizado para construir o documento.
 	 * 
-	 * @param templateInput
+	 * @param templateInput - Stream contendo o template
 	 * 
 	 * @return Esta instância após a operação
 	 * 
@@ -918,7 +921,7 @@ public class PdfDocMix {
 	/**
 	 * Define o template que será utilizado para construir o documento.
 	 * 
-	 * @param templatePath
+	 * @param templatePath - Caminho do arquivo contendo o template
 	 * 
 	 * @return Esta instância após a operação
 	 * 
@@ -933,7 +936,7 @@ public class PdfDocMix {
 	/**
 	 * Define o template que será utilizado para construir o documento.
 	 * 
-	 * @param templateFile
+	 * @param templateFile - Arquivo contendo o template
 	 * 
 	 * @return Esta instância após a operação
 	 * 
@@ -1087,8 +1090,8 @@ public class PdfDocMix {
 	/**
 	 * Coloca uma imagem no pdf de acordo com o nome do field no templante.
 	 * 
-	 * @param fieldName
-	 * @param image
+	 * @param fieldName - Nome do campo no template
+	 * @param image - Imagem a ser colocada no campo
 	 * 
 	 * @since 0.2
 	 */

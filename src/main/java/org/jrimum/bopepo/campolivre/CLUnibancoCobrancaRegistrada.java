@@ -20,49 +20,48 @@ import org.jrimum.utilix.text.Strings;
  * com registro.
  * </p>
  * 
- * <p>
- * Layout:<br />
- * <div align="center">
- * <p align="center">
- * <font face="Arial">Cobrança Direta (com registro)</font>
+ * Layout:<br>
+ * <div style="text-align: center;">
+ * <p style="text-align: center;">
+ * <span style="font-family: Arial;">Cobrança Direta (com registro)</span>
  * </p>
  * 
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" >
+ * collapse; border: 1px solid #111111;" >
+ * <caption>Campo Livre para Cobrança Direta (com registro) do Banco Unibanco</caption>
  * <tr>
- * <td align="center" bgcolor="#C0C0C0"><strong><font face="Arial">Posição</font></strong></td>
- * <td bgcolor="#C0C0C0"><strong><font face="Arial">Campo Livre No Código De
- * Barras (20 a 44)</font></strong></td>
+ * <td style="text-align: center; background-color: #C0C0C0;"><strong><span style="font-family: Arial;">Posição</span></strong></td>
+ * <td style="background-color: #C0C0C0;"><strong><span style="font-family: Arial;">Campo Livre No Código De
+ * Barras (20 a 44)</span></strong></td>
  * <tr>
- * <td align="center"><font face="Arial">20 a 21</font></td>
- * <td><font face="Arial">Código da transação = 04</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">20 a 21</span></td>
+ * <td><span style="font-family: Arial;">Código da transação = 04</span></td>
  * 
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">22 a 27</font></td>
- * <td><font face="Arial">Data do Vencimento do Título (AAMMDD)</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">22 a 27</span></td>
+ * <td><span style="font-family: Arial;">Data do Vencimento do Título (AAMMDD)</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">28 a 31</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">28 a 31</span></td>
  * 
- * <td><font face="Arial">Agência do Cedente</font></td>
+ * <td><span style="font-family: Arial;">Agência do Cedente</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">32</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">32</span></td>
  * 
- * <td><font face="Arial">Dígito Verificador da Agência do Cedente</font></td>
+ * <td><span style="font-family: Arial;">Dígito Verificador da Agência do Cedente</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">33 a 43</font></td>
- * <td><font face="Arial">Nosso Número</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">33 a 43</span></td>
+ * <td><span style="font-family: Arial;">Nosso Número</span></td>
  * </tr>
  * <tr>
  * 
- * <td align="center"><font face="Arial">44</font></td>
- * <td><font face="Arial">Super Digito do Nosso Número (*)</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">44</span></td>
+ * <td><span style="font-family: Arial;">Super Digito do Nosso Número (*)</span></td>
  * </tr>
  * </table> </div>
- * </p>
  * 
  * 
  * @author <a href="http://gilmatryx.googlepages.com/">Gilmar P.S.L.</a>
@@ -164,7 +163,7 @@ class CLUnibancoCobrancaRegistrada extends AbstractCLUnibanco {
 	 * </p>
 	 * 
 	 * 
-	 * @param nossoNumero
+	 * @param nossoNumero String contendo o nosso número do título para cálculo do super dígito.
 	 * 
 	 * @return Dígito verficador calculado
 	 * 

@@ -65,8 +65,8 @@ public class NotSupportedBancoException extends CampoLivreException {
 	}
 	
 	/**
-	 * @param message
-	 * @param cause
+	 * @param message Mensagem de erro que descreve a exceção.
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	@SuppressWarnings("unused")
 	private NotSupportedBancoException(String message, Throwable cause) {
@@ -74,7 +74,7 @@ public class NotSupportedBancoException extends CampoLivreException {
 	}
 	
 	/**
-	 * @param message
+	 * @param message Mensagem de erro que descreve a exceção.
 	 */
 	@SuppressWarnings("unused")
 	private NotSupportedBancoException(String message) {
@@ -82,7 +82,7 @@ public class NotSupportedBancoException extends CampoLivreException {
 	}
 	
 	/**
-	 * @param cause
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	@SuppressWarnings("unused")
 	private NotSupportedBancoException(Throwable cause) {

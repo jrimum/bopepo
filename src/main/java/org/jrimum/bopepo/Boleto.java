@@ -140,9 +140,9 @@ public class Boleto {
 	/**
 	 * Cria um boleto pronto para ser gerado.
 	 * 
-	 * @param titulo
-	 * @throws NotSupportedBancoException 
-	 * @throws NotSupportedCampoLivreException 
+	 * @param titulo O título com as informações para geração do boleto.
+	 * @throws NotSupportedBancoException se o banco do título não tiver implementação de campo livre.
+	 * @throws NotSupportedCampoLivreException se o banco do título tiver implementação de campo livre, mas não for possível construir um campo livre com os dados do título.
 	 */
 	public Boleto(Titulo titulo)throws IllegalArgumentException, NotSupportedBancoException, NotSupportedCampoLivreException{
 
@@ -178,8 +178,8 @@ public class Boleto {
 	}
 
 	/**
-	 * @param titulo
-	 * @param campoLivre
+	 * @param titulo O título com as informações para geração do boleto.
+	 * @param campoLivre O campo livre com as informações para geração do boleto.
 	 */
 	public Boleto(Titulo titulo, CampoLivre campoLivre) {
 		super();

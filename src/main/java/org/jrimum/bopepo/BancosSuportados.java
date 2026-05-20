@@ -38,8 +38,8 @@ import org.jrimum.domkee.financeiro.banco.febraban.CodigoDeCompensacaoBACEN;
 
 /**
  * <p>
- * Enumeração dos bancos segundo o <a href="http://www.bcb.gov.br>Banco Central
- * do Brasil</a> que são suportados por este componente na tarefa de geração de
+ * Enumeração dos bancos segundo o <a href="http://www.bcb.gov.br">Banco Central do Brasil</a>
+ * que são suportados por este componente na tarefa de geração de
  * boletos.
  * </p>
  * 
@@ -57,19 +57,19 @@ import org.jrimum.domkee.financeiro.banco.febraban.CodigoDeCompensacaoBACEN;
  * enumeradas e não enumeradas como melhor for o caso.
  * </p>
  * 
- * <h5>EXEMPLOS:</h5>
+ * <h1>EXEMPLOS:</h1>
  * 
  * <p>
- * Para uma nova instância do Banco do Brasil faça: <br />
- * <br />
+ * Para uma nova instância do Banco do Brasil faça: <br>
+ * <br>
  * <code>
  *   IBanco bancoDoBrasil = EnumBancos.BANCO_DO_BRASIL.newInstance();
  *   </code>
  * </p>
  * 
  * <p>
- * Para utilizar somento o código de compensação: <br />
- * <br />
+ * Para utilizar somento o código de compensação: <br>
+ * <br>
  * <code>
  *   EnumBancos.BANCO_DO_BRASIL.getCodigoDeCompensacao();
  *   </code>
@@ -77,8 +77,8 @@ import org.jrimum.domkee.financeiro.banco.febraban.CodigoDeCompensacaoBACEN;
  * 
  * <p>
  * Para saber se um banco é suportado pelo componete, veja a lista antes
- * (LinkParaLista) ou faça: <br />
- * <br />
+ * (LinkParaLista) ou faça: <br>
+ * <br>
  * <code>
  *   EnumBancos.isSuportado(banco.getCodigoDeCompensacao)
  *   </code>
@@ -209,7 +209,7 @@ public enum BancosSuportados{
 	/**
 	 * Tipo enumerado que representa o <strong>Banco Itaú</strong>, código de
 	 * compensação <strong><tt>341</tt></strong> <a
-	 * href="http://www.	.com.br">site</a>.
+	 * href="http://www.itau.com.br">site</a>.
 	 * 
 	 * @since 0.2
 	 */
@@ -218,7 +218,7 @@ public enum BancosSuportados{
 	/**
 	 * Tipo enumerado que representa o <strong>Banco ABN AMRO Real</strong>
 	 * (<a href="http://www.bancoreal.com.br">http://www.bancoreal.com.br</a>),
-	 * código de compensação <strong><tt>356</tt></strong>. <br/>
+	 * código de compensação <strong><tt>356</tt></strong>. <br>
 	 * <p>
 	 * Obs: Os bancos <strong>Sudameris</strong> e <strong>Bandepe</strong>
 	 * foram incorporados ao Banco Real, portanto para gerar boletos bancários
@@ -369,10 +369,10 @@ public enum BancosSuportados{
 	 * única instância para cada banco.
 	 * </p>
 	 * 
-	 * @param codigoDeCompensacaoBACEN
-	 * @param cNPJ
-	 * @param instituicao
-	 * @param segmento
+	 * @param codigoDeCompensacaoBACEN Código de compensação do banco na COMPE - BACEN.
+	 * @param cnpj CNPJ registrado na COMPE - BACEN.
+	 * @param instituicao Nome da instituição registrado na COMPE - BACEN.
+	 * @param segmento Segmento bancário da instituição registrado na COMPE - BACEN.
 	 * 
 	 * @see java.lang.Enum
 	 * @see <a
@@ -398,7 +398,7 @@ public enum BancosSuportados{
 	 * representado pelo <code>codigoDeCompensacao</code>.
 	 * </p>
 	 * 
-	 * @param codigoDeCompensacao
+	 * @param codigoDeCompensacao código de compensação do banco a ser verificado.
 	 * @return verdadeiro se existe implementação para o banco em questão.
 	 * 
 	 * @since 0.2
@@ -413,13 +413,13 @@ public enum BancosSuportados{
 	 * </p>
 	 * <p>
 	 * Cada instância retornada por este método contém:
+	 * </p>
 	 * <ul>
 	 * <li><tt>Código de componsação</tt></li>
 	 * <li><tt>Nome da instituição</tt></li>
 	 * <li><tt>CNPJ da instituição</tt></li>
 	 * <li><tt>Segmento da instituição bancária</tt></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @return Uma instância do respectivo banco.
 	 * 

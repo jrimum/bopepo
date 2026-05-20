@@ -94,8 +94,8 @@ public class Files {
 	 * 
 	 * @return Objeto File com o conteúdo sendo o dos bytes
 	 * 
-	 * @throws FileNotFoundException
-	 * @throws IOException
+	 * @throws FileNotFoundException - Caso o arquivo não seja encontrado.
+	 * @throws IOException - Caso ocorra algum erro de E/S.
 	 * @throws IllegalArgumentException
 	 *             Caso {@code pathName} ou {@code bytes} seja null, vazio ou
 	 *             contenha apenas espaços em branco
@@ -122,8 +122,8 @@ public class Files {
 	 * 
 	 * @return Objeto File com o conteúdo sendo o dos bytes
 	 * 
-	 * @throws FileNotFoundException
-	 * @throws IOException
+	 * @throws FileNotFoundException - Caso o arquivo não seja encontrado.
+	 * @throws IOException - Caso ocorra algum erro de E/S.
 	 * @throws IllegalArgumentException
 	 *             Caso {@code pathName} ou {@code bytes} seja null, vazio ou
 	 *             contenha apenas espaços em branco
@@ -161,7 +161,7 @@ public class Files {
 	 * 
 	 * @return ByteArrayOutputStream ou null
 	 * 
-	 * @throws IOException
+	 * @throws IOException - Caso ocorra algum erro de E/S.
 	 * @throws IllegalArgumentException
 	 *             Caso os {@code bytes} sejam {@code null}.
 	 * 
@@ -181,9 +181,9 @@ public class Files {
 	/**
 	 * Retorna o conteúdo do arquivo em um array de bytes.
 	 * 
-	 * @param file
+	 * @param file - Arquivo a ser lido.
 	 * @return Conteúdo em um array de bytes.
-	 * @throws IOException
+	 * @throws IOException - Caso ocorra algum erro de E/S.
 	 * @throws IllegalArgumentException
 	 *             Caso o {@code file} seja {@code null}.
 	 */
@@ -219,9 +219,9 @@ public class Files {
 	 * Fecha o {@code InputStream} após leitura.
 	 * </p>
 	 * 
-	 * @param input
+	 * @param input - InputStream a ser lido.
 	 * @return Conteúdo em um array de bytes.
-	 * @throws IOException
+	 * @throws IOException - Caso ocorra algum erro de E/S.
 	 * @throws IllegalArgumentException
 	 *             Caso o {@code input} seja {@code null}.
 	 */

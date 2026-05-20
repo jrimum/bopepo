@@ -42,15 +42,20 @@ import org.jrimum.utilix.Exceptions;
  * 
  * <p>
  * Campo Livre para o Banco Mercantil do Brasil. Segue o seguinte formato:
- * <br/>
+ * <br>
+ * </p>
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" width="60%" id="campolivre">
- * <tr> <thead>
+ * collapse; border: 1px solid #111111;" width="60%" id="campolivre">
+ * <caption>Campo Livre do Banco Mercantil do Brasil</caption>
+ * <thead>
+ * <tr>
  * <th >Posição </th>
  * <th >Tamanho</th>
  * <th >Picture</th>
  * <th >Conteúdo</th>
- * </thead> </tr>
+ * </tr>
+ * </thead>
+ * <tbody style="text-align:center">
  * <tr>
  * <td >20-23</td>
  * <td >4</td>
@@ -73,10 +78,10 @@ import org.jrimum.utilix.Exceptions;
  * <td >44-44</td>
  * <td >1</td>
  * <td >9</td>
- * <td >Indicador de desconto:<br/>=2 sem desconto<br/>=0 com desconto</td>
+ * <td >Indicador de desconto:<br>=2 sem desconto<br>=0 com desconto</td>
  * </tr>
+ * </tbody>
  * </table>
- * </p>
  * 
  * @author <a href="mailto:romulomail@gmail.com">Rômulo Augusto</a>
  * 

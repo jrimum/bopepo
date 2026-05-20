@@ -45,10 +45,10 @@ import org.jrimum.utilix.Exceptions;
  * Campo livre padrão do Banco Itaú
  * </p>
  * 
-  * <p>
  * <h2>Layout do Banco Itaú para o campo livre PADRÃO</h2>
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" id="campolivre">
+ * collapse; border: 1px solid #111111;" id="campolivre">
+ * <caption>Campo Livre do Banco Itaú para Cobrança sem Registro - Carteiras Padrão</caption>
  * <thead>
  * <tr>
  * <th>Posição</th>
@@ -102,7 +102,6 @@ import org.jrimum.utilix.Exceptions;
  * </tr>
  * </tbody>
  * </table>
- * </p>
  * 
  * @author <a href="mailto:romulomail@gmail.com">Rômulo Augusto</a>
  * @author <a href="mailto:misaelbarreto@gmail.com">Misael Barreto</a>
@@ -169,7 +168,8 @@ class CLItauPadrao extends AbstractCLItau {
 	 * </p>
 	 * <p>
 	 * Exemplo do cálculo:
-	 * <br />
+	 * <br>
+	 * </p>
 	 * <pre>
 	 * AG / CONTA = 0057 / 12345-7 CART / NNº = 110 / 12345678-?
 	 * 
@@ -198,19 +198,18 @@ class CLItauPadrao extends AbstractCLItau {
 	 * 
 	 * Total 								            72
 	 * 
-	 * Dividir o resultado da soma por 10 => 72 / 10 = 7, resto = 2
+	 * Dividir o resultado da soma por 10 =&gt; 72 / 10 = 7, resto = 2
 	 *  
 	 * DAC = 10 - 2 = 8
 	 * Portanto DAC = 8
 	 * </pre>
-	 * </p>
 	 * 
-	 * @param codigoDaAgencia
-	 * @param codigoDaConta
-	 * @param codigoDaCarteira
-	 * @param nossoNumero
-	 * @return Integer dígito
-	 * 
+	 * @param codigoDaAgencia código da agência
+	 * @param codigoDaConta código da conta
+	 * @param codigoDaCarteira código da carteira
+	 * @param nossoNumero nosso número
+	 * @return dígito verificador
+	 *
 	 * @since 0.2
 	 */
 	private Integer calculeDigitoDaPosicao31(Integer codigoDaAgencia,
@@ -245,7 +244,8 @@ class CLItauPadrao extends AbstractCLItau {
 	 * do código da conta.
 	 * </p>
 	 * <p>
-	 * O cálculo é feito da seguinte forma: <br />
+	 * O cálculo é feito da seguinte forma: <br>
+	 * </p>
 	 * <ol>
 	 * <li>
 	 * Multiplica-se cada algarismo do campo pela sequência de multiplicadores 
@@ -259,16 +259,14 @@ class CLItauPadrao extends AbstractCLItau {
 	 * </li>
 	 * <li>
 	 * Encontre o DAC através da seguinte expressão: DAC = 10 – Mod 10 (N)
-	 * <br />
+	 * <br>
 	 * OBS.: Se o resultado da etapa d for 10, considere o DAC = 0.
 	 * </li>
 	 * </ol>
 	 * 
-	 * </p>
-	 * 
-	 * @param codigoDaAgencia
-	 * @param codigoDaConta
-	 * @return Integer digito
+	 * @param codigoDaAgencia código da agência
+	 * @param codigoDaConta código da conta
+	 * @return Integer dígito
 	 * 
 	 * @since 0.2
 	 */

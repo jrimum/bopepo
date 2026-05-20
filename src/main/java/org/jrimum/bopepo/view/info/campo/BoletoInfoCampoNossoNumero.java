@@ -46,7 +46,11 @@ public class BoletoInfoCampoNossoNumero {
 	 * Retorna o nosso número fomatado no estilo "123456-7".
 	 * 
 	 * 
-	 * @param titulo
+	 * @param titulo Título a ser formatado
+	 * 
+	 * @see org.jrimum.domkee.financeiro.banco.febraban.Titulo#getNossoNumero()
+	 * @see org.jrimum.domkee.financeiro.banco.febraban.Titulo#getDigitoDoNossoNumero()
+	 *
 	 * @return string formatada para ser exibida no boleto
 	 */
 	public static String getTextoNossoNumero(Titulo titulo) {

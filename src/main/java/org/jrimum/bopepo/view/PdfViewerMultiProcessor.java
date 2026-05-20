@@ -150,21 +150,21 @@ class PdfViewerMultiProcessor {
 
 	/**
 	 * Gera um arquivo PDF para cada boleto contido na lista. O nome do arquivo
-	 * segue a forma:<br />
-	 * <br />
+	 * segue a forma:<br>
+	 * <br>
 	 * <tt>diretorio + (/ ou \\) prefixo + (indice do arquivo na lista + 1) + sufixo + ".pdf"</tt>
 	 * 
 	 * <p>
 	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file,
-	 * "BoletoPrefixo", "exSufixo");} <br />
-	 * <br />
+	 * "BoletoPrefixo", "exSufixo");} <br>
+	 * <br>
 	 * Arquivos gerados:
+	 * </p>
 	 * <ul>
 	 * <li><strong>BoletoPrefixo1exSufixo.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo2exSufixo.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo3exSufixo.pdf</strong></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param boletos
 	 *            Lista com os boletos a serem agrupados

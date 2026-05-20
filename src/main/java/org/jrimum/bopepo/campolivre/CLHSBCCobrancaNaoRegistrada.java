@@ -48,17 +48,19 @@ import org.jrimum.utilix.Objects;
  * </p>
  * 
  * 	<table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * 	collapse" bordercolor="#111111" width="60%" id="campolivre">
- * 		<tr>
- * 			<thead>
+ * 	collapse; border: 1px solid #111111;" width="60%" id="campolivre">
+ *  <caption>Campo Livre do Banco HSBC para Cobrança Não Registrada</caption>
+ * 		<thead>
+ * 			<tr>
  *				<th>Posição </th>
  * 				<th>Tamanho</th>
  * 				<th>Picture</th>
  * 				<th>Conteúdo (terminologia padrão)</th>
  * 				<th>Conteúdo (terminologia do banco)</th>
- * 			</thead>
- * 		</tr>
+ * 			</tr>
+ * 		</thead>
  * 
+ * 		<tbody style="text-align:center">
  * 		<tr>
  * 			<td>20-26</td>
  * 			<td>7</td>
@@ -93,6 +95,7 @@ import org.jrimum.utilix.Objects;
  * 			<td>2 FIXO</td>
  * 			<td>Código do Aplicativo CNR = 2</td>
  * 		</tr>
+ * 		</tbody>
  * </table>
  * 
  * 

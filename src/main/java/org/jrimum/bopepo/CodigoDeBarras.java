@@ -52,8 +52,9 @@ import org.jrimum.vallia.digitoverificador.BoletoCodigoDeBarrasDV;
  * </p>
  * <div>
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * 	collapse" bordercolor="#111111" width="100%"> 
- * <thead bgcolor="#DEDEDE">
+ * 	collapse; border: 1px solid #111111;" width="100%"> 
+ * <caption>Código de Barras</caption>
+ * <thead style="background-color: #DEDEDE;">
  * <tr>
  * <th>Posição </th>
  * <th>Tamanho</th>
@@ -171,8 +172,8 @@ public class CodigoDeBarras extends BlockOfFields{
 	 * Cria um Código de Barras a partir do título e campo livre passados.
 	 * </p>
 	 * 
-	 * @param titulo
-	 * @param campoLivre
+	 * @param titulo título com as informações para geração do código de barras
+	 * @param campoLivre campo livre com as informações para geração do código de barras
 	 * 
 	 * @see CampoLivre
 	 */
@@ -260,7 +261,7 @@ public class CodigoDeBarras extends BlockOfFields{
 	 * forma, a data do vencimento do bloqueto.
 	 * </p>
 	 * 
-	 * @param vencimento
+	 * @param vencimento data de vencimento do título
 	 */
 	private void calculateAndSetFatorDeVencimento(Date vencimento) {
 

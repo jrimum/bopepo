@@ -41,7 +41,7 @@ import org.jrimum.utilix.Exceptions;
 
 /**
  * <p>
- * Serviços utilitários do universo bancário, como por exemplo calcular o fator
+ * <code>Serviços utilitários do universo bancário, como por exemplo calcular o fator
  * de vencimento de boletos.</code>
  * </p>
  * 
@@ -75,7 +75,7 @@ public class FatorDeVencimento{
 	
 	/**
 	 * <p>
-	 * Bruno Augusto da Silva <brunoaugustosilva8@gmail.com>
+	 * Bruno Augusto da Silva &lt;brunoaugustosilva8@gmail.com&gt;
 	 * Range de controle de fatores vencidos.
 	 * </p>
 	 */
@@ -83,7 +83,7 @@ public class FatorDeVencimento{
 	
 	/**
 	 * <p>
-	 * Bruno Augusto da Silva <brunoaugustosilva8@gmail.com>
+	 * Bruno Augusto da Silva &lt;brunoaugustosilva8@gmail.com&gt;
 	 * Range de controle de fatores a vencer.
 	 * </p>
 	 */
@@ -134,7 +134,7 @@ public class FatorDeVencimento{
 	 * @param data
 	 *            data de vencimento de um título
 	 * @return fator de vencimento calculado
-	 * @throws IllegalArgumentException
+	 * @throws IllegalArgumentException Caso a data de vencimento seja anterior a data base ou posterior a data limite
 	 * 
 	 * @since 0.2
 	 */
@@ -161,8 +161,8 @@ public class FatorDeVencimento{
 	 * @param dataVencimento - Data de vencimento truncada de um titulo
 	 * @param dataHoje - Data de execucao truncada
 	 * @return fator de vencimento calculado e validado
-	 * @throws IllegalArgumentException Caso o {@code fatorDeVencimento} < {@code fatorDeHoje} - {@linkplain #RANGE_FATORES_VENCIDOS}
-	 * ou {@code fatorDeVencimento} > {@code fatorDeHoje} + {@linkplain #RANGE_FATORES_A_VENCER}
+	 * @throws IllegalArgumentException Caso o {@code fatorDeVencimento} &lt; {@code fatorDeHoje} - {@linkplain #RANGE_FATORES_VENCIDOS}
+	 * ou {@code fatorDeVencimento} &gt; {@code fatorDeHoje} + {@linkplain #RANGE_FATORES_A_VENCER}
 	 */
 	private static int geraFator(Date dataVencimento, Date dataHoje) throws IllegalArgumentException {
 		
@@ -192,7 +192,7 @@ public class FatorDeVencimento{
 	 *            - Número entre o intervalo (incluíndo) 0 e 9999
 	 * @return Data do vencimento
 	 * @throws IllegalArgumentException
-	 *             Caso o {@code fator} < 0 ou {@code fator} > 9999
+	 *             Caso o {@code fator} &lt; 0 ou {@code fator} &gt; 9999
 	 */
 	public static Date toDate(int fator) throws IllegalArgumentException {
 		
@@ -209,7 +209,7 @@ public class FatorDeVencimento{
 	 * <p>Lança exceção caso o {@code fator} estja fora do intervalo.</p> 
 	 * 
 	 * @param fatorDeVencimento - Número entre o intervalo (incluíndo) 0 e 9999
-	 * @throws IllegalArgumentException Caso o {@code fator} < 0 ou {@code fator} > 9999
+	 * @throws IllegalArgumentException Caso o {@code fator} &lt; 0 ou {@code fator} &gt; 9999
 	 */
 	private static void checkIntervalo(int fatorDeVencimento) throws IllegalArgumentException {
 
@@ -228,8 +228,8 @@ public class FatorDeVencimento{
 	 * 
 	 * @param fatorDeVencimento - Número entre o a data base e o vencimento atual
 	 * @param fatorDeHoje - Número entre o a data base e a data de execucao
-	 * @throws IllegalArgumentException Caso o {@code fatorDeVencimento} < {@code fatorDeHoje} - {@linkplain #RANGE_FATORES_VENCIDOS}
-	 * ou {@code fatorDeVencimento} > {@code fatorDeHoje} + {@linkplain #RANGE_FATORES_A_VENCER}
+	 * @throws IllegalArgumentException Caso o {@code fatorDeVencimento} &lt; {@code fatorDeHoje} - {@linkplain #RANGE_FATORES_VENCIDOS}
+	 * ou {@code fatorDeVencimento} &gt; {@code fatorDeHoje} + {@linkplain #RANGE_FATORES_A_VENCER}
 	 */
 	private static void checkIntervaloHoje(int fatorDeVencimento, int fatorDeHoje) throws IllegalArgumentException {
 		

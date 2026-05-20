@@ -40,8 +40,9 @@ import org.jrimum.texgit.type.component.FixedField;
  * O campo livre do bradesco deve seguir esta forma:
  * </p>
  * 
- * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="campolivre">
- * <thead bgcolor="#DEDEDE">
+ * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #111111;" width="100%" id="campolivre">
+ * <caption>Campo Livre do Banco Rural para Cobrança sem Registro</caption>
+ * <thead style="background-color: #DEDEDE;">
  * <tr>
  * <th>Posição</th>
  * <th>Tamanho</th>
@@ -49,7 +50,8 @@ import org.jrimum.texgit.type.component.FixedField;
  * <th>Conteúdo (terminologia padrão)</th>
  * <th>Conteúdo (terminologia do banco)</th>
  * </tr>
- * </thead> <tbody style="text-align:center">
+ * </thead> 
+ * <tbody style="text-align:center">
  * <tr>
  * <td >20-20</td>
  * <td >1</td>
@@ -102,6 +104,7 @@ import org.jrimum.texgit.type.component.FixedField;
  * <td style="text-align:left;padding-left:10">Número da Parcela (completar com zeros a esquerda quando necessário)</td>
  * <td style="text-align:left;padding-left:10">Número da Parcela</td>
  * </tr>
+ * </tbody>
  * </table>
  * 
  * @see org.jrimum.bopepo.campolivre.AbstractCampoLivre
