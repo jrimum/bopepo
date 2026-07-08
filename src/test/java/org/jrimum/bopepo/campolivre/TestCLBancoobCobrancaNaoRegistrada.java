@@ -49,25 +49,25 @@ import org.junit.Test;
  */
 public class TestCLBancoobCobrancaNaoRegistrada extends AbstractCampoLivreBaseTest<CLBancoobCobrancaNaoRegistrada>{
 	
-	private final int NOSSO_NUMERO_LENGTH = 7;
+	private final int NOSSO_NUMERO_LENGTH = 8;
 
 	@Before
 	public void setUp(){
 
 		titulo.getContaBancaria().setBanco(BancosSuportados.BANCOOB.create());
-		titulo.getContaBancaria().setAgencia(new Agencia(4340));
-		titulo.getContaBancaria().setNumeroDaConta(new NumeroDaConta(1, "0"));
+		titulo.getContaBancaria().setAgencia(new Agencia(0001));
+		titulo.getContaBancaria().setNumeroDaConta(new NumeroDaConta(80000789, "1"));
 		titulo.getContaBancaria().setCarteira(new Carteira(1));
-		titulo.setNossoNumero("0200000");
+		titulo.setNossoNumero("00200000");
 		titulo.setDigitoDoNossoNumero("1");
 
 		createCampoLivreToTest();
 
-		setCampoLivreEsperadoComoString("1434001000001002000001001");
+		setCampoLivreEsperadoComoString("1000180000789100200000101");
 	}
 	
 	@Test(expected = CampoLivreException.class)
-	public void seNaoPermiteNossoNumeroComTamanhoDiferenteDe7() {
+	public void seNaoPermiteNossoNumeroComTamanhoDiferenteDe8() {
 		testeSeNaoPermiteNossoNumeroComTamanhoDiferenteDoEspecificado(NOSSO_NUMERO_LENGTH + 1);
 	}
 	
