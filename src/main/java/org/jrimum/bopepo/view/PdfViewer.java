@@ -37,7 +37,7 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.net.URL;
 
-import org.apache.commons.lang.builder.ToStringBuilder;
+import org.apache.commons.lang3.builder.ToStringBuilder;
 import org.apache.log4j.Logger;
 import org.jrimum.bopepo.Boleto;
 import org.jrimum.bopepo.pdf.Files;
@@ -83,7 +83,7 @@ class PdfViewer {
 	/**
 	 * Para uso interno do componente
 	 * 
-	 * @param boleto
+	 * @param boleto Boleto para visualização
 	 * 
 	 * @since 0.2
 	 * 
@@ -218,7 +218,7 @@ class PdfViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param template
+	 * @param template em array de bytes do template
 	 * 
 	 * @since 0.2
 	 * 
@@ -230,7 +230,7 @@ class PdfViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templateUrl
+	 * @param templateUrl URL do arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -246,7 +246,7 @@ class PdfViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templateInput
+	 * @param templateInput InputStream do template
 	 * 
 	 * @since 0.2
 	 * 
@@ -262,8 +262,7 @@ class PdfViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templatePath
-	 * 
+	 * @param templatePath Caminho completo do arquivo contendo o template
 	 * @since 0.2
 	 * 
 	 */
@@ -274,7 +273,7 @@ class PdfViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templateFile
+	 * @param templateFile Arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -391,7 +390,7 @@ class PdfViewer {
 	/**
 	 * Define o boleto a ser usado no preenchimento do PDF.
 	 * 
-	 * @param boleto
+	 * @param boleto Boleto para visualização
 	 * 
 	 * @since 0.2
 	 */

@@ -118,10 +118,11 @@ abstract class AbstractCLItau extends AbstractCampoLivre {
 	 * O cálculo é feito através do módulo 10.
 	 * </p>
 	 * 
-	 * @param campo
+	 * @param campo String contendo os campos do campo livre (Chave ASBACE) da posição 0 à 23 para cálculo do dígito verificador.
 	 * @return Dígito verificador do campo fornecido.
 	 * 
-	 * @since 
+	 * @since 0.2
+	 * @see Modulo
 	 */
 	protected Integer calculeDigitoVerificador(String campo) {
 				

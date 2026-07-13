@@ -31,10 +31,10 @@
 
 package org.jrimum.bopepo;
 
-import static org.apache.commons.lang.StringUtils.EMPTY;
-import static org.apache.commons.lang.StringUtils.isBlank;
-import static org.apache.commons.lang.StringUtils.isNotBlank;
-import static org.apache.commons.lang.StringUtils.trim;
+import static org.apache.commons.lang3.StringUtils.EMPTY;
+import static org.apache.commons.lang3.StringUtils.isBlank;
+import static org.apache.commons.lang3.StringUtils.isNotBlank;
+import static org.apache.commons.lang3.StringUtils.trim;
 import static org.jrimum.utilix.Objects.checkNotNull;
 import static org.jrimum.utilix.text.Strings.WHITE_SPACE;
 
@@ -384,8 +384,8 @@ public final class BoletoUtil {
 	 * FEBRABAN.
 	 * </p>
 	 * <p>
-	 * "<strong>dddddddddddddddddddddddddddddddddddddddddddd</strong>" <br />
-	 * <b>&rArr;</b> <br />
+	 * "<strong>dddddddddddddddddddddddddddddddddddddddddddd</strong>" <br>
+	 * <b>&rArr;</b> <br>
 	 * "<strong>ddddd.ddddd ddddd.dddddd ddddd.dddddd d dddddddddddddd</strong>"
 	 * </p>
 	 * 
@@ -411,8 +411,8 @@ public final class BoletoUtil {
 	 * Transforma um código de barras em uma linha digitável numérica.
 	 * </p>
 	 * <p>
-	 * "<strong>dddddddddddddddddddddddddddddddddddddddddddd</strong>" <br />
-	 * <b>&rArr;</b> <br />
+	 * "<strong>dddddddddddddddddddddddddddddddddddddddddddd</strong>" <br>
+	 * <b>&rArr;</b> <br>
 	 * "<strong>ddddddddddddddddddddddddddddddddddddddddddddddd</strong>"
 	 * </p>
 	 * 
@@ -471,8 +471,8 @@ public final class BoletoUtil {
 	 * </p>
 	 * <p>
 	 * "<strong>ddddd.ddddd ddddd.dddddd ddddd.dddddd d dddddddddddddd</strong>"
-	 * <br />
-	 * <b>&rArr;</b> <br />
+	 * <br>
+	 * <b>&rArr;</b> <br>
 	 * "<strong>dddddddddddddddddddddddddddddddddddddddddddd</strong>"
 	 * </p>
 	 * 
@@ -499,8 +499,8 @@ public final class BoletoUtil {
 	 * Transforma uma linha digitável não formatada em um código de barras.
 	 * </p>
 	 * <p>
-	 * "<strong>ddddddddddddddddddddddddddddddddddddddddddddddd</strong>" <br />
-	 * <b>&rArr;</b> <br />
+	 * "<strong>ddddddddddddddddddddddddddddddddddddddddddddddd</strong>" <br>
+	 * <b>&rArr;</b> <br>
 	 * "<strong>dddddddddddddddddddddddddddddddddddddddddddd</strong>"
 	 * </p>
 	 * 
@@ -545,8 +545,8 @@ public final class BoletoUtil {
 	 * </p>
 	 * <p>
 	 * "<strong>ddddd.ddddd ddddd.dddddd ddddd.dddddd d dddddddddddddd</strong>"
-	 * <br />
-	 * <b>&rArr;</b> <br />
+	 * <br>
+	 * <b>&rArr;</b> <br>
 	 * "<strong>ddddddddddddddddddddddddddddddddddddddddddddddd</strong>"
 	 * </p>
 	 * 
@@ -576,8 +576,8 @@ public final class BoletoUtil {
 	 * Transforma linha digitável númerica em FEBRABAN:
 	 * </p>
 	 * <p>
-	 * "<strong>ddddddddddddddddddddddddddddddddddddddddddddddd</strong>" <br />
-	 * <b>&rArr;</b> <br />
+	 * "<strong>ddddddddddddddddddddddddddddddddddddddddddddddd</strong>" <br>
+	 * <b>&rArr;</b> <br>
 	 * "<strong>ddddd.ddddd ddddd.dddddd ddddd.dddddd d dddddddddddddd</strong>"
 	 * </p>
 	 * 
@@ -626,7 +626,7 @@ public final class BoletoUtil {
 	 * Informa se um dado código de barras é válido ou não.
 	 * </p>
 	 * 
-	 * @param codigoDeBarras
+	 * @param codigoDeBarras string contendo somente números
 	 * @return true = valida
 	 */
 	public static boolean isCodigoDeBarrasValido(String codigoDeBarras) {
@@ -645,7 +645,7 @@ public final class BoletoUtil {
 	 * Informa se uma dada linha digitável formatada é válida ou não.
 	 * </p>
 	 * 
-	 * @param linhaDigitavel
+	 * @param linhaDigitavel A linha digitável com as informações para geração do boleto.
 	 * @return true = valida
 	 */
 	public static boolean isLinhaDigitavelFormatadaValida(
@@ -666,7 +666,7 @@ public final class BoletoUtil {
 	 * Informa se uma dada linha digitável é válida ou não.
 	 * </p>
 	 * 
-	 * @param linhaDigitavel
+	 * @param linhaDigitavel A linha digitável com as informações para geração do boleto.
 	 * @return true = valida
 	 */
 	public static boolean isLinhaDigitavelNumericaValida(
@@ -694,7 +694,6 @@ public final class BoletoUtil {
 	 * <p>
 	 * Onde o número de dígitos é igual a 54 e o número de espaços é igual a 4.
 	 * </p>
-	 * <p>
 	 * <ul>
 	 * <li>Caso a string seja nula, lança uma <code>IllegalArgumentException</code>;
 	 * </li>
@@ -702,7 +701,6 @@ public final class BoletoUtil {
 	 * <li>Caso não esteja no formato especificado, lança uma
 	 * <code>LinhaDigitavelException</code>.</li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @see #checkExistsLinhaDigitavel(String)
 	 * 
@@ -755,7 +753,6 @@ public final class BoletoUtil {
 	 * <p>
 	 * Onde o número de dígitos é igual a 47.
 	 * </p>
-	 * <p>
 	 * <ul>
 	 * <li>Caso a string seja nula, lança uma <code>IllegalArgumentException</code>;
 	 * </li>
@@ -763,11 +760,10 @@ public final class BoletoUtil {
 	 * <li>Caso não esteja no formato especificado, lança uma
 	 * <code>LinhaDigitavelException</code>.</li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @see #checkExistsLinhaDigitavel(String)
 	 * 
-	 * @param linhaDigitavel
+	 * @param linhaDigitavel string no formato FEBRABAN
 	 * @throws IllegalArgumentException
 	 *             quando a string é nula ou quando a string é vazia
 	 * @throws LinhaDigitavelException
@@ -801,7 +797,6 @@ public final class BoletoUtil {
 	 * <p>
 	 * Onde o número de dígitos é igual a 44.
 	 * </p>
-	 * <p>
 	 * <ul>
 	 * <li>Caso a string seja nula, lança uma <code>IllegalArgumentException</code>;
 	 * </li>
@@ -809,11 +804,10 @@ public final class BoletoUtil {
 	 * <li>Caso não esteja no formato especificado, lança uma
 	 * <code>LinhaDigitavelException</code>.</li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @see #checkExistsLinhaDigitavel(String)
 	 * 
-	 * @param codigoDeBarras
+	 * @param codigoDeBarras O código de barras com as informações para geração do boleto.
 	 * @throws IllegalArgumentException
 	 *             quando a string é nula ou quando a string é vazia
 	 * @throws CodigoDeBarrasException
@@ -846,7 +840,7 @@ public final class BoletoUtil {
 	 * Considera-se vazia se <code>linhaDigitavel.trim().length()</code> == 0.
 	 * </p>
 	 * 
-	 * @param linhaDigitavel
+	 * @param linhaDigitavel A linha digitável com as informações para geração do boleto.
 	 * 
 	 * @throws IllegalArgumentException
 	 *             quando a string é nula ou quando a string é vazia
@@ -874,7 +868,7 @@ public final class BoletoUtil {
 	 * Considera-se vazia se <code>linhaDigitavel.trim().length()</code> == 0.
 	 * </p>
 	 * 
-	 * @param codigoDeBarras
+	 * @param codigoDeBarras O código de barras com as informações para geração do boleto.
 	 * @throws IllegalArgumentException
 	 *             quando a string é nula ou quando a string é vazia
 	 */

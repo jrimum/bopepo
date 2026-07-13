@@ -33,7 +33,7 @@ import static java.lang.String.format;
 import static java.math.BigDecimal.ZERO;
 import static org.jrimum.domkee.financeiro.banco.febraban.Banco.isCodigoDeCompensacaoOK;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.apache.log4j.Logger;
 import org.jrimum.bopepo.BancosSuportados;
 import org.jrimum.domkee.financeiro.banco.ParametroBancario;
@@ -55,13 +55,11 @@ import org.jrimum.utilix.text.Strings;
  * Factory.
  * </p>
  * 
- * <p>
  * <dl>
- * <dt><strong>Field Livre:</strong>
+ * <dt><strong>Field Livre:</strong></dt>
  * <dd>É um espaço reservado no código de barras e a sua implementação varia de
- * banco para banco.</dd></dt>
+ * banco para banco.</dd>
  * </dl>
- * </p>
  * 
  * 
  * @author <a href="http://gilmatryx.googlepages.com/">Gilmar P.S.L</a>
@@ -136,6 +134,8 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 
 	/**
 	 * Subclasses não precisam definir o tamanho.
+	 * @param fieldsLength - Número de campos
+	 * @param stringLength - Tamanho da string do campo livre
 	 */
 	@SuppressWarnings("unused")
 	private AbstractCampoLivre(Integer fieldsLength, Integer stringLength) {
@@ -267,7 +267,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * seguida esta instância pronta para escrita.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre.
 	 * 
 	 * @return a instância pronta para escrita
 	 * 
@@ -289,7 +289,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * lança-la.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -301,7 +301,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * livre deixando-o pronto para escrita.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -339,7 +339,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -354,7 +354,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -369,7 +369,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -392,7 +392,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * lança uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -407,7 +407,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * senão lança uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -419,11 +419,11 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	/**
 	 * <p>
 	 * Verifica se o código da carteira da conta bancária do título não é nulo e
-	 * se é um número > 0, caso contrário lança uma {@code
+	 * se é um número &gt; 0, caso contrário lança uma {@code
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -443,7 +443,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param limite - Limite máximo permitido
 	 * 
 	 * @since 0.2
@@ -461,7 +461,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -473,10 +473,10 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	/**
 	 * <p>
 	 * Verifica se o código do número da agência bancária não é nulo e se é
-	 * um número > 0, caso contrário lança uma {@code IllegalArgumentException}.
+	 * um número &gt; 0, caso contrário lança uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -496,7 +496,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param limite
 	 *            - Limite máximo permitido
 	 * 
@@ -516,7 +516,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -533,7 +533,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * senão lança uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -545,10 +545,10 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	/**
 	 * <p>
 	 * Verifica se o código do do número da conta bancária não é nulo e se é um
-	 * número > 0, caso contrário lança uma {@code IllegalArgumentException}.
+	 * número &gt; 0, caso contrário lança uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -568,7 +568,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param limite - Limite máximo permitido
 	 * 
 	 * @since 0.2
@@ -587,7 +587,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -604,7 +604,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * numérico, caso contrário lança uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -622,7 +622,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * <tt>"Tamanho do nosso número [%s] diferente do esperado [%s]!"</tt>.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param length
 	 *            - Tamanho que deve ser
 	 * 
@@ -642,7 +642,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * determinada.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param length
 	 *            - Tamanho que deve ser
 	 * @param msg
@@ -662,7 +662,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -680,7 +680,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * <tt>"Tamanho [%s] do dígito do nosso número [\"%s\"] diferente do esperado [%s]!"</tt>.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param length
 	 *            - Tamanho que deve ser
 	 * 
@@ -700,7 +700,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * determinada.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param length
 	 *            - Tamanho que deve ser
 	 * @param msg
@@ -719,7 +719,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * 
 	 * @since 0.2
 	 */
@@ -736,7 +736,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * uma {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param param
 	 *            Parâmetro a ser validado
 	 * 
@@ -756,7 +756,7 @@ abstract class AbstractCampoLivre extends BlockOfFields implements CampoLivre {
 	 * {@code IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @param param
 	 *            Parâmetro a ser validado
 	 * @param limite

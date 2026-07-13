@@ -46,8 +46,9 @@ import org.jrimum.vallia.digitoverificador.TipoDeModulo;
  * O campo livre do banco Sicredi deve seguir esta forma:
  * </p>
  * 
- * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="campolivre">
- * <thead bgcolor="#DEDEDE">
+ * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #111111;" width="100%" id="campolivre">
+ * <caption>Campo Livre do Banco Sicredi</caption>
+ * <thead style="background-color: #DEDEDE;">
  * <tr>
  * <th>Posição</th>
  * <th>Tamanho</th>
@@ -55,7 +56,8 @@ import org.jrimum.vallia.digitoverificador.TipoDeModulo;
  * <th>Conteúdo (terminologia padrão)</th>
  * <th>Conteúdo (terminologia do banco)</th>
  * </tr>
- * </thead> <tbody style="text-align:center">
+ * </thead> 
+ * <tbody style="text-align:center">
  * <tr>
  * <td >20-20</td>
  * <td >1</td>
@@ -116,6 +118,7 @@ import org.jrimum.vallia.digitoverificador.TipoDeModulo;
  * <td style="text-align:left;padding-left:10">Dígito verificador do campo livre calculado por módulo 11 com aproveitamento total (resto igual a (0) zero ou (1) um o Dígito será (0) zero)</td>
  * <td style="text-align:left;padding-left:10">Dígito verificador do campo livre calculado por módulo 11 com aproveitamento total (resto igual a (0) zero ou (1) um o Dígito será (0) zero)</td>
  * </tr>
+ * </tbody>
  * </table>
  * 
  * @see org.jrimum.bopepo.campolivre.AbstractCampoLivre
@@ -240,7 +243,8 @@ class CLSicredi extends AbstractCLSicredi {
 	 * (carteira simples), caso contrário lança uma {@code
 	 * IllegalArgumentException}.
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
+	 * @throws IllegalArgumentException caso o código da carteira seja diferente de 1 (carteira simples)
 	 */
 	private void checkCarteiraSimples(Titulo titulo) {
 		

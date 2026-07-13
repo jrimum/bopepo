@@ -41,7 +41,7 @@ public abstract class AbstractCLBancoDoNordesteDoBrasil extends AbstractCampoLiv
 	}
 	
 	/**
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 * @return um CampoLivre
 	 * 
 	 * @see org.jrimum.bopepo.campolivre.AbstractCLBancoDoNordesteDoBrasil#create(Titulo)

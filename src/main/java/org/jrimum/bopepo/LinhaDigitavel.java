@@ -30,7 +30,7 @@
 
 package org.jrimum.bopepo;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.apache.log4j.Logger;
 import org.jrimum.texgit.type.component.BlockOfFields;
 import org.jrimum.texgit.type.component.FixedField;
@@ -43,13 +43,15 @@ import org.jrimum.vallia.digitoverificador.BoletoLinhaDigitavelDV;
  * 
  * Representa a linha digitável do boleto, embora a linha digitável contenha a
  * mesma informação do código de barras, essa informação é disposta de uma forma
- * diferente e são acrescentados 3 dígitos verificadores. <br />
- * <br />
- * Modelo: <br />
- * <br />
+ * diferente e são acrescentados 3 dígitos verificadores. <br>
+ * <br>
+ * Modelo: <br>
+ * <br>
  * 
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" width="90%" id="linhaDigitável"> <thead>
+ * collapse; border: 1px solid #111111;" width="90%" id="linhaDigitavel"> 
+ * <caption>Linha Digitável do Boleto</caption>
+ * <thead>
  * <tr>
  * <th>Posição </th>
  * <th>Tamanho</th>
@@ -116,12 +118,12 @@ import org.jrimum.vallia.digitoverificador.BoletoLinhaDigitavelDV;
  * </tr>
  * </table>
  * 
- * <br />
- * <br />
+ * <br>
+ * <br>
  * 
  * Observações:
  * 
- * <br />
+ * <br>
  * <ul>
  * 
  * <li>Em cada um dos três primeiros campos, após a 5a posição, deve ser
@@ -129,7 +131,6 @@ import org.jrimum.vallia.digitoverificador.BoletoLinhaDigitavelDV;
  * quando necessário;</li>
  * <li>Quinto campo:
  * <ul>
- * <br />
  * <li>preenchimento com zeros entre o fator de vencimento e o valor até
  * completar 14 posições;
  * <li>a existência de “0000” no campo “fator de vencimento” da linha digitável
@@ -141,7 +142,7 @@ import org.jrimum.vallia.digitoverificador.BoletoLinhaDigitavelDV;
  * barras, a representação deverá ser com zeros;</li>
  * <li>não deverá conter separação por pontos, vírgulas ou espaços;</li>
  * </ul>
- * <br />
+ * <br>
  * </li>
  * <li>Os dígitos verificadores referentes aos 1º, 2º e 3º campos não são
  * representados no código de barras;</li>
@@ -216,7 +217,7 @@ public class LinhaDigitavel extends BlockOfFields {
 	 * Cria uma linha digitável a partir do código de barras passado.
 	 * </p>
 	 * 
-	 * @param codigoDeBarras
+	 * @param codigoDeBarras Código de barras para composição da linha digitável.
 	 * 
 	 * @see CodigoDeBarras
 	 * 
@@ -315,7 +316,7 @@ public class LinhaDigitavel extends BlockOfFields {
 		/**
 		 * <p>
 		 * 
-		 * Aplicação do seguinte requisito da FEBRABAN: <br />
+		 * Aplicação do seguinte requisito da FEBRABAN: <br>
 		 * Em cada um dos três primeiros campos, após a quinta (5) posição, deve ser
 		 * inserido um ponto “.”, a fim de facilitar a visualização, para a
 		 * digitação, quando necessário.
@@ -342,7 +343,7 @@ public class LinhaDigitavel extends BlockOfFields {
 	}
 	
 	/**
-	 * Componhe o campo 1 da linha digitável com os seguintes dados: <br />
+	 * Componhe o campo 1 da linha digitável com os seguintes dados: <br>
 	 * <ul>
 	 * <li>Identificação do banco</li>
 	 * <li>Código de moeda (9 – Real)</li>
@@ -350,10 +351,6 @@ public class LinhaDigitavel extends BlockOfFields {
 	 * de barras)</li>
 	 * <li>Dígito verificador do primeiro campo</li>
 	 * </ul>
-	 * 
-	 * @param titulo
-	 * @param codigoDeBarra
-	 * @param calculadorDV
 	 */
 	private class InnerCampo1 extends InnerCampoFormatado{
 		
@@ -363,15 +360,15 @@ public class LinhaDigitavel extends BlockOfFields {
 		private static final long serialVersionUID = 2948116051922000890L;
 
 		/**
-		 * @param fieldsLength
-		 * @param stringLength
+		 * @param fieldsLength Número de campos
+		 * @param stringLength Tamanho da string do campo livre
 		 */
 		private InnerCampo1(Integer fieldsLength, Integer stringLength) {
 			super(fieldsLength, stringLength);
 		}
 		
 		/**
-		 * @param codigoDeBarras
+		 * @param codigoDeBarras Código de barras para composição do campo 1 da linha digitável.s
 		 */
 		private void load(CodigoDeBarras codigoDeBarras){
 				
@@ -394,15 +391,12 @@ public class LinhaDigitavel extends BlockOfFields {
 	}
 	
 	/**
-	 * Componhe o campo 2 da linha digitável com os seguintes dados: <br />
+	 * Componhe o campo 2 da linha digitável com os seguintes dados: <br>
 	 * <ul>
 	 * <li>6ª a 15ª posições do campo livre (posições 25 a 34 do código de
 	 * barras)</li>
 	 * <li>Dígito verificador do segundo campo</li>
 	 * </ul>
-	 * 
-	 * @param codigoDeBarra
-	 * @param calculadorDV
 	 */
 	private class InnerCampo2 extends InnerCampoFormatado{
 
@@ -412,8 +406,8 @@ public class LinhaDigitavel extends BlockOfFields {
 		private static final long serialVersionUID = -2201847536243988819L;
 
 		/**
-		 * @param fieldsLength
-		 * @param stringLength
+		 * @param fieldsLength Número de campos
+		 * @param stringLength Tamanho da string do campo livre
 		 */
 		private InnerCampo2(Integer fieldsLength, Integer stringLength) {
 			super(fieldsLength, stringLength);
@@ -421,7 +415,7 @@ public class LinhaDigitavel extends BlockOfFields {
 		
 		
 		/**
-		 * @param codigoDeBarras
+		 * @param codigoDeBarras Códigos de barras para composição do campo 2 da linha digitável.
 		 */
 		private void load(CodigoDeBarras codigoDeBarras){
 			
@@ -441,15 +435,13 @@ public class LinhaDigitavel extends BlockOfFields {
 	}
 	
 	/**
-	 * Componhe o campo 3 da linha digitável com os seguintes dados: <br />
+	 * Componhe o campo 3 da linha digitável com os seguintes dados: <br>
 	 * <ul>
 	 * <li>16ª a 25ª posições do campo livre (posições 35 a 44 do código de
 	 * barras)</li>
 	 * <li>Dígito verificador do terceiro campo</li>
 	 * </ul>
 	 * 
-	 * @param codigoDeBarra
-	 * @param calculadorDV
 	 */
 	private class InnerCampo3 extends InnerCampoFormatado{
 		
@@ -459,15 +451,15 @@ public class LinhaDigitavel extends BlockOfFields {
 		private static final long serialVersionUID = -4248472044788156665L;
 
 		/**
-		 * @param fieldsLength
-		 * @param stringLength
+		 * @param fieldsLength Número de campos
+		 * @param stringLength Tamanho da string do campo livre
 		 */
 		private InnerCampo3(Integer fieldsLength, Integer stringLength) {
 			super(fieldsLength, stringLength);
 		}
 		
 		/**
-		 * @param codigoDeBarras
+		 * @param codigoDeBarras Código de barras para composição do campo 3 da linha digitável.
 		 */
 		private void load(CodigoDeBarras codigoDeBarras){
 			
@@ -488,7 +480,7 @@ public class LinhaDigitavel extends BlockOfFields {
 	}
 	
 	/**
-	 * Componhe o campo 5 da linha digitável com os seguintes dados: <br />
+	 * Componhe o campo 5 da linha digitável com os seguintes dados: <br>
 	 * <ul>
 	 * <li>Posições 34 a 37 – fator de vencimento (posições 6 a 9 do código de
 	 * barras)</li>
@@ -496,7 +488,6 @@ public class LinhaDigitavel extends BlockOfFields {
 	 * código de barras)</li>
 	 * </ul>
 	 * 
-	 * @param codigoDeBarra
 	 */
 	private class InnerCampo5 extends InnerCampo{
 
@@ -506,15 +497,15 @@ public class LinhaDigitavel extends BlockOfFields {
 		private static final long serialVersionUID = -8040082112684009827L;
 
 		/**
-		 * @param fieldsLength
-		 * @param stringLength
+		 * @param fieldsLength Número de campos
+		 * @param stringLength Tamanho da string do campo livre
 		 */
 		private InnerCampo5(Integer fieldsLength, Integer stringLength) {
 			super(fieldsLength, stringLength);
 		}
 		
 		/**
-		 * @param codigoDeBarras
+		 * @param codigoDeBarras Código de barras
 		 */
 		private void load(CodigoDeBarras codigoDeBarras){
 			

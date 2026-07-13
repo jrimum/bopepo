@@ -60,7 +60,7 @@ abstract class AbstractCLBancoCitibank extends AbstractCampoLivre {
 	}
 
 	/**
-	 * @param titulo
+	 * @param titulo com os dados para construÃ§Ã£o do campo livre
 	 * @return um CampoLivre
 	 * 
 	 */

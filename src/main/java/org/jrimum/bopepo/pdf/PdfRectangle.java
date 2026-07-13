@@ -49,6 +49,9 @@ public class PdfRectangle extends Rectangle {
 	/**
 	 *Constrói um retângulo com os seguintes valores do array: 
 	 *[page, llx, lly, urx, ury].
+	 * @param positions - Array contendo os valores do retângulo e a página onde ele se encontra. Deve conter os seguintes valores: [page, llx, lly, urx, ury].
+	 * @throws IllegalArgumentException caso o array seja nulo ou contenha menos de 5 posições.
+	 * @throws NumberFormatException caso o array contenha valores não numéricos.
 	 */
 	public PdfRectangle(float[] positions) {
 		super(positions[1], positions[2], positions[3], positions[4]);
@@ -77,7 +80,7 @@ public class PdfRectangle extends Rectangle {
 
 	/**
 	 * Cria um retângulo a partir do objeto <code>Rectangle</code>.
-	 * @param rect
+	 * @param rect - Retângulo a ser convertido para <code>PdfRectangle</code>
 	 */
 	public PdfRectangle(Rectangle rect) {
 		super(rect);

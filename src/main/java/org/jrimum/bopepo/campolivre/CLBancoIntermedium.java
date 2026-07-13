@@ -39,13 +39,17 @@ import org.jrimum.utilix.Exceptions;
  * O campo livre do Banco Intermedium deve seguir esta forma:
  * 
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" width="60%" id="campolivre">
- * <tr> <thead>
+ * collapse; border: 1px solid #111111;" width="60%" id="campolivre">
+ * <caption>Campo Livre do Banco Intermedium para Cobrança sem Registro</caption>
+ * <thead>
+ * <tr>
  * <th >Posição </th>
  * <th >Tamanho</th>
  * <th >Picture</th>
  * <th>Conteúdo</th>
- * </thead> </tr>
+ * </tr>
+ * </thead>
+ * <tbody style="text-align:center">
  * <tr>
  * <td >20-23</td>
  * <td >4</td>
@@ -82,6 +86,7 @@ import org.jrimum.utilix.Exceptions;
  * <td >1 </td>
  * <td >Constante = 0</td>
  * </tr>
+ * </tbody>
  * </table>
  * 
  * 

@@ -63,8 +63,8 @@ public class CodigoDeBarrasException extends RuntimeException {
 	}
 
 	/**
-	 * @param message
-	 * @param cause
+	 * @param message Mensagem de erro que descreve a exceção.
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public CodigoDeBarrasException(String message, Throwable cause) {
 		super(message, cause);
@@ -72,7 +72,7 @@ public class CodigoDeBarrasException extends RuntimeException {
 	}
 
 	/**
-	 * @param message
+	 * @param message Mensagem de erro que descreve a exceção.
 	 */
 	public CodigoDeBarrasException(String message) {
 		super(message);
@@ -80,7 +80,7 @@ public class CodigoDeBarrasException extends RuntimeException {
 	}
 
 	/**
-	 * @param cause
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public CodigoDeBarrasException(Throwable cause) {
 		super(cause);

@@ -29,10 +29,10 @@
 
 package org.jrimum.bopepo.campolivre;
 
-import static org.apache.commons.lang.StringUtils.EMPTY;
-import static org.apache.commons.lang.StringUtils.containsAny;
-import static org.apache.commons.lang.StringUtils.isNumeric;
-import static org.apache.commons.lang.StringUtils.strip;
+import static org.apache.commons.lang3.StringUtils.EMPTY;
+import static org.apache.commons.lang3.StringUtils.containsAny;
+import static org.apache.commons.lang3.StringUtils.isNumeric;
+import static org.apache.commons.lang3.StringUtils.strip;
 
 import org.jrimum.domkee.financeiro.banco.febraban.Titulo;
 import org.jrimum.texgit.type.component.Fillers;
@@ -69,11 +69,11 @@ public final class CampoLivreFactory {
 	 * Caso exista implementação para o banco o retorno terá uma referência não nula.
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo O título do qual se deseja obter um campo livre.
 	 * 
 	 * @return Uma referência para um CampoLivre.
-	 * @throws NotSupportedBancoException 
-	 * @throws NotSupportedCampoLivreException 
+	 * @throws NotSupportedBancoException se o banco do título não tiver implementação de campo livre.
+	 * @throws NotSupportedCampoLivreException se o banco do título tiver implementação de campo livre, mas não for possível construir um campo livre com os dados do título.
 	 */
 	public static CampoLivre create(Titulo titulo) throws NotSupportedBancoException, NotSupportedCampoLivreException {
 
@@ -83,12 +83,12 @@ public final class CampoLivreFactory {
 	/**
 	 * Devolve um CampoLivre a partir de uma String.
 	 * 
-	 * @param strCampoLivre
+	 * @param strCampoLivre String contendo o campo livre a ser convertido em um CampoLivre. Esta String deve conter exatamente 25 caracteres numéricos, sem espaços em branco.
 	 * 
 	 * @return Referência para uma instância anônima de CampoLivre.
 	 * 
-	 * @throws NullPointerException
-	 * @throws IllegalArgumentException
+	 * @throws NullPointerException se a String fornecida for nula.
+	 * @throws IllegalArgumentException se a String fornecida for vazia, tiver tamanho diferente de 25, conter espaços em branco ou conter caracteres não numéricos.
 	 */
 	public static CampoLivre create(String strCampoLivre) {
 		Objects.checkNotNull(strCampoLivre);

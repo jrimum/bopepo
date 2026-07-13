@@ -54,29 +54,29 @@ public class CampoLivreException extends RuntimeException {
 	private static final long serialVersionUID = 893327780214327141L;
 
 	/**
-	 * 
+	 * Cria uma nova exceção sem mensagem de erro.
 	 */
 	public CampoLivreException() {
 		super();
 	}
 
 	/**
-	 * @param message
-	 * @param cause
+	 * @param message Mensagem de erro que descreve a exceção.
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public CampoLivreException(String message, Throwable cause) {
 		super(message, cause);
 	}
 
 	/**
-	 * @param message
+	 * @param message Mensagem de erro que descreve a exceção.
 	 */
 	public CampoLivreException(String message) {
 		super(message);
 	}
 
 	/**
-	 * @param cause
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public CampoLivreException(Throwable cause) {
 		super(cause);

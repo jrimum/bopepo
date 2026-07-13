@@ -13,8 +13,9 @@ import org.jrimum.utilix.Exceptions;
  * forma:
  * </p>
  * 
- * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="campolivre">
- * <thead bgcolor="#DEDEDE">
+ * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #111111;" width="100%" id="campolivre">
+ * <caption>Campo Livre do Banco Rural para Cobrança sem Registro</caption>
+ * <thead style="background-color: #DEDEDE;">
  * <tr>
  * <th>Posição</th>
  * <th>Tamanho</th>

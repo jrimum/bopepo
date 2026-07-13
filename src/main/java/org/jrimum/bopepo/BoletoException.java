@@ -55,15 +55,15 @@ public class BoletoException extends RuntimeException {
 	private static final long serialVersionUID = -3874521668322644183L;
 
 	/**
-	 * 
+	 * Cria uma nova exceção sem mensagem de erro.
 	 */
 	public BoletoException() {
 		
 	}
 
 	/**
-	 * @param message
-	 * @param cause
+	 * @param message Mensagem de erro que descreve a exceção.
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public BoletoException(String message, Throwable cause) {
 		super(message, cause);
@@ -71,7 +71,7 @@ public class BoletoException extends RuntimeException {
 	}
 
 	/**
-	 * @param message
+	 * @param message Mensagem de erro que descreve a exceção.
 	 */
 	public BoletoException(String message) {
 		super(message);
@@ -79,7 +79,7 @@ public class BoletoException extends RuntimeException {
 	}
 
 	/**
-	 * @param cause
+	 * @param cause Stack trace da exceção que causou a geração desta exceção.
 	 */
 	public BoletoException(Throwable cause) {
 		super(cause);

@@ -45,7 +45,8 @@ import org.jrimum.utilix.Objects;
  * PDF defines standard date format, which closely follows that of the
  * international standard ASN.1 (Abstract Syntax Notation One), defined in
  * ISO/IEC 8824. A date is a string of the form (<b>D:YYYYMMDDHHmmSSOHH'mm'</b>)
- * where: <br />
+ * where: <br>
+ * </p>
  * <ul>
  * <li><b>YYYY</b> is the year</li>
  * <li><b>MM</b> is the month</li>
@@ -60,6 +61,7 @@ import org.jrimum.utilix.Objects;
  * <li><b>mm</b> followed by ' is the absolute value of the offset from UT in
  * minutes (00-59)</li>
  * </ul>
+ * <p>
  * The apostrophe character (') after HH and mm is part of the syntax. All
  * fields after the year are optional. (The prefix D:, although also optional,
  * is strongly recommended.)
@@ -92,7 +94,7 @@ public class PdfDateConverter {
 	 * horário do meridiano de Greenwich então será usado, resultando em
 	 * D:YYYYMMDDHHmm{@code "Z00'00'"}.
 	 * 
-	 * @param date
+	 * @param date Data para conversão
 	 * 
 	 * @return data no formato PDF: {@code D:YYYYMMDDHHmmSSOHH'mm'}
 	 */
@@ -120,7 +122,7 @@ public class PdfDateConverter {
 	 * time zone, o fuso horário do meridiano de Greenwich então será usado,
 	 * resultando no valor {@code "Z00'00'"}.
 	 * 
-	 * @param date
+	 * @param date Data para conversão do fuso horário
 	 * 
 	 * @return time zone no formato {@code "OHH'mm'"}
 	 */

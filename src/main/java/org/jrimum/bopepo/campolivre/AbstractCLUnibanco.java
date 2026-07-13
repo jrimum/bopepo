@@ -44,7 +44,7 @@ abstract class AbstractCLUnibanco extends AbstractCampoLivre {
 	 * cálculo do <em>super dígito do nosso numero (cobrança com registro)</em>.
 	 * </p>
 	 * 
-	 * @param numero
+	 * @param numero String contendo os campos do campo livre (Chave ASBACE) da posição 0 à 23 para cálculo do dígito verificador.
 	 * @return String dígito
 	 * 
 	 * @since 0.2

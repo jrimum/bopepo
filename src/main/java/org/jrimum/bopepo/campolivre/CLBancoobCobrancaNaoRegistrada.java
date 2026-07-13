@@ -40,8 +40,9 @@ import org.jrimum.texgit.type.component.FixedField;
  * O campo livre do bradesco deve seguir esta forma:
  * </p>
  * 
- * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="campolivre">
- * <thead bgcolor="#DEDEDE">
+ * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #111111;" width="100%" id="campolivre">
+ * <caption>Campo Livre do Banco Rural para Cobrança sem Registro</caption>
+ * <thead style="background-color: #DEDEDE;">
  * <tr>
  * <th>Posição</th>
  * <th>Tamanho</th>
@@ -49,7 +50,8 @@ import org.jrimum.texgit.type.component.FixedField;
  * <th>Conteúdo (terminologia padrão)</th>
  * <th>Conteúdo (terminologia do banco)</th>
  * </tr>
- * </thead> <tbody style="text-align:center">
+ * </thead> 
+ * <tbody style="text-align:center">
  * <tr>
  * <td >20-20</td>
  * <td >1</td>
@@ -82,8 +84,8 @@ import org.jrimum.texgit.type.component.FixedField;
  * </tr>
  * <tr>
  * <td >34-40</td>
- * <td >7</td>
- * <td >9(7)</td>
+ * <td >8</td>
+ * <td >9(8)</td>
  * <td style="text-align:left;padding-left:10">Número do título(sem o dígito
  * verificador, completar com zeros a esquerda quando necessário)</td>
  * <td style="text-align:left;padding-left:10">Nosso Número (sem dígito)</td>
@@ -102,6 +104,7 @@ import org.jrimum.texgit.type.component.FixedField;
  * <td style="text-align:left;padding-left:10">Número da Parcela (completar com zeros a esquerda quando necessário)</td>
  * <td style="text-align:left;padding-left:10">Número da Parcela</td>
  * </tr>
+ * </tbody>
  * </table>
  * 
  * @see org.jrimum.bopepo.campolivre.AbstractCampoLivre
@@ -122,9 +125,9 @@ public class CLBancoobCobrancaNaoRegistrada extends AbstractCLBancoob{
 	private static final long serialVersionUID = 2864939240695151533L;
 	
 	/**
-	 * Número de campos = 6.
+	 * Número de campos = 7.
 	 */
-	protected static final Integer FIELDS_LENGTH = 8;
+	protected static final Integer FIELDS_LENGTH = 7;
 	
 	/**
 	 * Tamanho do campo Carteira = 1. 
@@ -147,9 +150,9 @@ public class CLBancoobCobrancaNaoRegistrada extends AbstractCLBancoob{
 	protected static final Integer COBRANCA_SIMPLES = Integer.valueOf(1);
 	
 	/**
-	 * Tamanho do campo Nosso Número = 7.
+	 * Tamanho do campo Nosso Número = 8.
 	 */
-	private static final Integer NOSSO_NUMERO_LENGTH = Integer.valueOf(7);
+	private static final Integer NOSSO_NUMERO_LENGTH = Integer.valueOf(8);
 	
 	/**
 	 * Tamanho do campo Dígito Verificador do Nosso Número = 1.
@@ -157,9 +160,9 @@ public class CLBancoobCobrancaNaoRegistrada extends AbstractCLBancoob{
 	private static final Integer DV_NOSSO_NUMERO_LENGTH = Integer.valueOf(1);
 	
 	/**
-	 * Tamanho do campo Conta = 6. 
+	 * Tamanho do campo Conta = 8. 
 	 */
-	private static final Integer CONTA_LENGTH = Integer.valueOf(6);
+	private static final Integer CONTA_LENGTH = Integer.valueOf(8);
 	
 	/**
 	 * Tamanho do campo Dígito da conta = 1
@@ -197,14 +200,14 @@ public class CLBancoobCobrancaNaoRegistrada extends AbstractCLBancoob{
 		checkCodigoDaAgencia(titulo);
 		checkCodigoDaAgenciaMenorOuIgualQue(titulo, 9999);
 		checkNossoNumero(titulo);
-		checkTamanhoDoNossoNumero(titulo, NN7);
+		checkTamanhoDoNossoNumero(titulo, NN8);
 		checkDigitoDoNossoNumero(titulo);
 		checkTamanhoDigitoDoNossoNumero(titulo, DV_NOSSO_NUMERO_LENGTH);
 		checkNumeroDaContaNotNull(titulo);
 		checkCodigoDoNumeroDaConta(titulo);
-		checkCodigoDoNumeroDaContaMenorOuIgualQue(titulo, 9999999);
+		checkCodigoDoNumeroDaContaMenorOuIgualQue(titulo, 99999999);
 		checkDigitoDoCodigoDoNumeroDaConta(titulo);
-		checkCodigoDoNumeroDaContaMenorOuIgualQue(titulo, 999999);
+		checkCodigoDoNumeroDaContaMenorOuIgualQue(titulo, 99999999);
 	}
 
 	@Override
@@ -228,11 +231,11 @@ public class CLBancoobCobrancaNaoRegistrada extends AbstractCLBancoob{
 
 		this.add(new FixedField<Integer>(titulo.getContaBancaria().getCarteira().getCodigo(), CARTEIRA_LENGTH, Fillers.ZERO_LEFT));
 		this.add(new FixedField<Integer>(titulo.getContaBancaria().getAgencia().getCodigo(), AGENCIA_LENGTH, Fillers.ZERO_LEFT));
-		this.add(new FixedField<Integer>(codigoDaModalidadeDeCobranca, MODALIDADE_DE_COBRANCA_LENGTH, Fillers.ZERO_LEFT));
 		this.add(new FixedField<Integer>(titulo.getContaBancaria().getNumeroDaConta().getCodigoDaConta(), CONTA_LENGTH, Fillers.ZERO_LEFT));
 		this.add(new FixedField<String>(titulo.getContaBancaria().getNumeroDaConta().getDigitoDaConta(), DV_CONTA_LENGTH, Fillers.ZERO_LEFT));
 		this.add(new FixedField<String>(titulo.getNossoNumero(),NOSSO_NUMERO_LENGTH, Fillers.ZERO_LEFT));
 		this.add(new FixedField<String>(titulo.getDigitoDoNossoNumero(),DV_NOSSO_NUMERO_LENGTH));
-		this.add(new FixedField<Integer>(numeroDaParcela, NUMERO_DA_PARCELA_LENGTH, Fillers.ZERO_LEFT));
+		this.add(new FixedField<Integer>(codigoDaModalidadeDeCobranca, MODALIDADE_DE_COBRANCA_LENGTH, Fillers.ZERO_LEFT));
+		//this.add(new FixedField<Integer>(numeroDaParcela, NUMERO_DA_PARCELA_LENGTH, Fillers.ZERO_LEFT));
 	}
 }

@@ -30,7 +30,7 @@
 
 package org.jrimum.bopepo.view.info.campo;
 
-import static org.apache.commons.lang.StringUtils.EMPTY;
+import static org.apache.commons.lang3.StringUtils.EMPTY;
 import static org.jrimum.utilix.Objects.isNotNull;
 
 import org.jrimum.domkee.financeiro.banco.febraban.EntidadeDeCobranca;
@@ -50,7 +50,7 @@ public class BoletoInfoCampoPessoa {
 	 * <li>"Empresa Boa, CNPJ: 00.123.456/0001-78"</li>
 	 * </ul>
 	 * 
-	 * @param pessoa
+	 * @param pessoa Pessoa a ser formatada
 	 * @return string formatada para ser exibida no boleto
 	 */
 	public static String getTextoNomeCprfDaPessoa(EntidadeDeCobranca pessoa) {

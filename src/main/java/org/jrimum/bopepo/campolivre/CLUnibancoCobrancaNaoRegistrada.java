@@ -1,6 +1,6 @@
 package org.jrimum.bopepo.campolivre;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.jrimum.domkee.financeiro.banco.febraban.ContaBancaria;
 import org.jrimum.domkee.financeiro.banco.febraban.Titulo;
 import org.jrimum.texgit.type.component.Fillers;
@@ -15,48 +15,47 @@ import org.jrimum.utilix.text.Strings;
  * Representação do campo livre usado para boletos com carteiras (<em>cobrança</em>)
  * sem registro.
  * </p>
- * 
- * <p>
- * Layout:<br />
- * <div align="center">
- * <p align="center">
- * <font face="Arial">Cobrança Especial (sem registro)</font>
+ *
+ * Layout:<br>
+ * <div style="text-align: center;">
+ * <p style="text-align: center;">
+ * <span style="font-family: Arial;">Cobrança Especial (sem registro)</span>
  * </p>
  * 
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" >
+ * collapse; border: 1px solid #111111;" >
+ * <caption>Campo Livre para Cobrança Especial (sem registro) do Banco Unibanco</caption>
  * <tr>
- * <td align="center" bgcolor="#C0C0C0"><strong><font face="Arial">Posição</font></strong></td>
- * <td bgcolor="#C0C0C0"><strong><font face="Arial">Campo Livre No Código De
- * Barras (20 a 44)</font></strong></td>
+ * <td style="text-align: center; background-color: #C0C0C0;"><strong><span style="font-family: Arial;">Posição</span></strong></td>
+ * <td style="background-color: #C0C0C0;"><strong><span style="font-family: Arial;">Campo Livre No Código De
+ * Barras (20 a 44)</span></strong></td>
  * <tr>
- * <td align="center"><font face="Arial">20</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">20</span></td>
  * 
- * <td><font face="Arial">Código da transação = 5</font></td>
+ * <td><span style="font-family: Arial;">Código da transação = 5</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">21 a 26</font></td>
- * <td><font face="Arial">Número do Cliente (Espécie de conta)</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">21 a 26</span></td>
+ * <td><span style="font-family: Arial;">Número do Cliente (Espécie de conta)</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">27</font></td>
- * <td><font face="Arial">Dígito Verificador do Número do Cliente</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">27</span></td>
+ * <td><span style="font-family: Arial;">Dígito Verificador do Número do Cliente</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">28 a 29</font></td>
- * <td><font face="Arial">zeros</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">28 a 29</span></td>
+ * <td><span style="font-family: Arial;">zeros</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">30 a 43</font></td>
- * <td><font face="Arial">Referência do Cliente (Nosso Número Gerado Pelo
- * Cliente)</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">30 a 43</span></td>
+ * <td><span style="font-family: Arial;">Referência do Cliente (Nosso Número Gerado Pelo
+ * Cliente)</span></td>
  * </tr>
  * <tr>
- * <td align="center"><font face="Arial">44</font></td>
- * <td><font face="Arial">Dígito Verificador da Referência do Cliente</font></td>
+ * <td style="text-align: center;"><span style="font-family: Arial;">44</span></td>
+ * <td><span style="font-family: Arial;">Dígito Verificador da Referência do Cliente</span></td>
  * </tr>
  * </table> </div>
- * </p>
  * 
  * 
  * @author <a href="http://gilmatryx.googlepages.com/">Gilmar P.S.L.</a>

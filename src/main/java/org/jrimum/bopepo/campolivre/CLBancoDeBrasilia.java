@@ -318,7 +318,7 @@ public class CLBancoDeBrasilia extends AbstractCLBancoDeBrasilia{
 	 * Disponibiliza no objeto titulo os dígitos da CHAVE ASBACE = mesmo que o
 	 * campo livre menos os dois ultimos digitos.
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre.
 	 * 
 	 * @since 0.2
 	 */
@@ -339,12 +339,12 @@ public class CLBancoDeBrasilia extends AbstractCLBancoDeBrasilia{
 	/**
 	 * <p>
 	 * Verifica se o código da carteira da conta bancária do título não é nulo e
-	 * se é um número > 0, caso contrário lança uma {@code
+	 * se é um número &gt; 0, caso contrário lança uma {@code
 	 * IllegalArgumentException}.
 	 * </p>
 	 * 
-	 * @param titulo
-	 * 
+	 * @param titulo com os dados para construção do campo livre.
+	 * @throws IllegalArgumentException caso o código da carteira não seja 1 ou 2.
 	 * @since 0.2
 	 */
 	private void checkCarteiraComOuSemRegistro(Titulo titulo) {

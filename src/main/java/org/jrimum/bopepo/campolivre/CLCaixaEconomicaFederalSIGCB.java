@@ -42,7 +42,8 @@ import org.jrimum.vallia.digitoverificador.Modulo;
  * O campo livre para o modelo SIGCB segue esta forma:
  * </p>
  * 
- * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: * collapse" bordercolor="#111111" width="60%" id="campolivre">
+ * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #111111;" width="60%" id="campolivre">
+ * <caption>Campo Livre do Banco Caixa Econômica Federal para Cobrança com SIGCB</caption>
  * <thead>
  * <tr>
  * <td>Posição</td>
@@ -171,6 +172,7 @@ class CLCaixaEconomicaFederalSIGCB extends AbstractCLCaixaEconomicaFederal {
 
 	 * <p>
 	 * Os campos utilizados são:
+	 * </p>
 	 * <ul>
 	 * <li>Código do Cedente: 06 posições</li>
 	 * <li>Dígito Verificador do Código do Cedente: 01 posição</li>
@@ -180,7 +182,6 @@ class CLCaixaEconomicaFederalSIGCB extends AbstractCLCaixaEconomicaFederal {
 	 * <li>Constante 2: 01 posição</li>
 	 * <li>Nosso Número – Seqüência 3: 09 posições</li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @return String com campos, exceto o dígito verificador.
 	 * 
@@ -194,7 +195,7 @@ class CLCaixaEconomicaFederalSIGCB extends AbstractCLCaixaEconomicaFederal {
 	/**
 	 * Este dígito é calculado através do Módulo 11 com os pesos 2 e 9.
 	 * 
-	 * @param numeroParaCalculo
+	 * @param numeroParaCalculo String contendo os campos do campo livre (Chave ASBACE) da posição 0 à 23 para cálculo do dígito verificador.
 	 * @return digito
 	 * 
 	 * @since 0.2

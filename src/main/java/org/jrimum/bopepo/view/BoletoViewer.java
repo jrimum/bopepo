@@ -30,7 +30,7 @@
 
 package org.jrimum.bopepo.view;
 
-import static org.apache.commons.lang.StringUtils.EMPTY;
+import static org.apache.commons.lang3.StringUtils.EMPTY;
 import static org.jrimum.utilix.Objects.isNotNull;
 
 import java.io.ByteArrayOutputStream;
@@ -58,13 +58,13 @@ import org.jrimum.utilix.text.Strings;
  * 
  * <p>
  * Exemplo de formas de visualização:
+ * </p>
  * <ul>
  * <li>PDF</li>
  * <li>Stream</li>
  * <li>Array de Bytes</li>
  * <li>Outros</li>
  * </ul>
- * </p>
  * 
  * @author <a href="http://gilmatryx.googlepages.com/">Gilmar P.S.L.</a>
  * @author <a href="mailto:misaelbarreto@gmail.com">Misael Barreto</a>
@@ -232,6 +232,7 @@ public class BoletoViewer {
 
 	/**
 	 * Para uso interno do componente
+	 * @param pdfViewer Visualizador de PDF a ser utilizado
 	 */
 	protected BoletoViewer(PdfViewer pdfViewer) {
 		
@@ -246,7 +247,7 @@ public class BoletoViewer {
 	 * 
 	 * @param boleto
 	 *            Boleto preenchido
-	 * 
+	 * @return Instância do viewer ou null caso o boleto seja nulo
 	 * @throws IllegalArgumentException
 	 *             Caso o {@code boleto} seja nulo
 	 */
@@ -698,21 +699,21 @@ public class BoletoViewer {
 	/**
 	 * <p>
 	 * Gera o arquivo PDF para cada boleto contido na lista. O nome do arquivo
-	 * segue a forma:<br />
-	 * <br />
+	 * segue a forma:<br>
+	 * <br>
 	 * <tt>diretorio + (/ ou \\) + (indice do arquivo na lista + 1) + ".pdf"</tt>
 	 * </p>
 	 * 
 	 * <p>
-	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file);} <br />
-	 * <br />
+	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file);} <br>
+	 * <br>
 	 * Arquivos gerados:
+	 * </p>
 	 * <ul>
 	 * <li><strong>1.pdf</strong></li>
 	 * <li><strong>2.pdf</strong></li>
 	 * <li><strong>3.pdf</strong></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param boletos
 	 *            Lista com os boletos a serem agrupados
@@ -735,21 +736,21 @@ public class BoletoViewer {
 	/**
 	 * <p>
 	 * Gera o arquivo PDF para cada boleto contido na lista. O nome do arquivo
-	 * segue a forma:<br />
-	 * <br />
+	 * segue a forma:<br>
+	 * <br>
 	 * <tt>diretorio + (/ ou \\) + (indice do arquivo na lista + 1) + ".pdf"</tt>
 	 * </p>
 	 * 
 	 * <p>
-	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file);} <br />
-	 * <br />
+	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file);} <br>
+	 * <br>
 	 * Arquivos gerados:
+	 * </p>
 	 * <ul>
 	 * <li><strong>1.pdf</strong></li>
 	 * <li><strong>2.pdf</strong></li>
 	 * <li><strong>3.pdf</strong></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param boletos
 	 *            Lista com os boletos a serem agrupados
@@ -772,22 +773,22 @@ public class BoletoViewer {
 	/**
 	 * <p>
 	 * Gera o arquivo PDF para cada boleto contido na lista. O nome do arquivo
-	 * segue a forma:<br />
-	 * <br />
+	 * segue a forma:<br>
+	 * <br>
 	 * <tt>diretorio + (/ ou \\) prefixo + (indice do arquivo na lista + 1) + ".pdf"</tt>
 	 * </p>
 	 * 
 	 * <p>
 	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file,
-	 * "BoletoPrefixo");} <br />
-	 * <br />
+	 * "BoletoPrefixo");} <br>
+	 * <br>
 	 * Arquivos gerados:
+	 * </p>
 	 * <ul>
 	 * <li><strong>BoletoPrefixo1.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo2.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo3.pdf</strong></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param boletos
 	 *            Lista com os boletos a serem agrupados
@@ -812,22 +813,22 @@ public class BoletoViewer {
 	/**
 	 * <p>
 	 * Gera o arquivo PDF para cada boleto contido na lista. O nome do arquivo
-	 * segue a forma:<br />
-	 * <br />
+	 * segue a forma:<br>
+	 * <br>
 	 * <tt>diretorio + (/ ou \\) prefixo + (indice do arquivo na lista + 1) + ".pdf"</tt>
 	 * </p>
 	 * 
 	 * <p>
 	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file,
-	 * "BoletoPrefixo");} <br />
-	 * <br />
+	 * "BoletoPrefixo");} <br>
+	 * <br>
 	 * Arquivos gerados:
+	 * </p>
 	 * <ul>
 	 * <li><strong>BoletoPrefixo1.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo2.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo3.pdf</strong></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param boletos
 	 *            Lista com os boletos a serem agrupados
@@ -852,22 +853,22 @@ public class BoletoViewer {
 	/**
 	 * <p>
 	 * Gera o arquivo PDF para cada boleto contido na lista. O nome do arquivo
-	 * segue a forma:<br />
-	 * <br />
+	 * segue a forma:<br>
+	 * <br>
 	 * <tt>diretorio + (/ ou \\) prefixo + (indice do arquivo na lista + 1) + sufixo + ".pdf"</tt>
 	 * </p>
 	 * 
 	 * <p>
 	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file,
-	 * "BoletoPrefixo", "exSufixo");} <br />
-	 * <br />
+	 * "BoletoPrefixo", "exSufixo");} <br>
+	 * <br>
 	 * Arquivos gerados:
+	 * </p>
 	 * <ul>
 	 * <li><strong>BoletoPrefixo1exSufixo.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo2exSufixo.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo3exSufixo.pdf</strong></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param boletos
 	 *            Lista com os boletos a serem agrupados
@@ -893,22 +894,22 @@ public class BoletoViewer {
 	/**
 	 * <p>
 	 * Gera o arquivo PDF para cada boleto contido na lista. O nome do arquivo
-	 * segue a forma:<br />
-	 * <br />
+	 * segue a forma:<br>
+	 * <br>
 	 * <tt>diretorio + (/ ou \\) prefixo + (indice do arquivo na lista + 1) + sufixo + ".pdf"</tt>
 	 * </p>
 	 * 
 	 * <p>
 	 * Exemplo, uma lista com 3 boletos: {@code onePerPDF(boletos, file,
-	 * "BoletoPrefixo", "exSufixo");} <br />
-	 * <br />
+	 * "BoletoPrefixo", "exSufixo");} <br>
+	 * <br>
 	 * Arquivos gerados:
+	 * </p>
 	 * <ul>
 	 * <li><strong>BoletoPrefixo1exSufixo.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo2exSufixo.pdf</strong></li>
 	 * <li><strong>BoletoPrefixo3exSufixo.pdf</strong></li>
 	 * </ul>
-	 * </p>
 	 * 
 	 * @param boletos
 	 *            Lista com os boletos a serem agrupados
@@ -1126,7 +1127,7 @@ public class BoletoViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param template
+	 * @param template Arquivo com o template para geração
 	 * 
 	 * @return Esta instância após a operação
 	 * 
@@ -1147,7 +1148,7 @@ public class BoletoViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templateUrl
+	 * @param templateUrl URL do arquivo template
 	 * 
 	 * @since 0.2
 	 * 
@@ -1168,7 +1169,7 @@ public class BoletoViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templateInput
+	 * @param templateInput InputStream do template
 	 * 
 	 * @since 0.2
 	 * 
@@ -1189,7 +1190,7 @@ public class BoletoViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templatePath
+	 * @param templatePath Caminho completo do arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -1210,7 +1211,7 @@ public class BoletoViewer {
 	/**
 	 * Define o template que será utilizado para construir o boleto.
 	 * 
-	 * @param templateFile
+	 * @param templateFile Arquivo contendo o template
 	 * 
 	 * @since 0.2
 	 * 
@@ -1381,7 +1382,7 @@ public class BoletoViewer {
 	 * Atualiza o objeto BoletoViewer mantendo as "invariantes".
 	 * </p>
 	 * 
-	 * @param boleto
+	 * @param boleto boleto a ser visualizado
 	 * 
 	 * @since 0.2
 	 */

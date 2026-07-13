@@ -43,14 +43,18 @@ import org.jrimum.vallia.digitoverificador.TipoDeModulo;
  * O campo livre do Banco Real deve seguir esta forma:
  * 
  * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:
- * collapse" bordercolor="#111111" id="campolivre">
- * <tr> <thead>
+ * collapse; border: 1px solid #111111;" id="campolivre">
+ * <caption>Campo Livre do Banco Real para Cobrança sem Registro - Nosso Número de 17 dígitos e Convênio de 7 posições</caption>
+ * <thead>
+ * <tr>
  * <th >Posição </th>
  * <th >Tamanho</th>
  * <th >Picture</th>
  * <th>Conteúdo (terminologia padrão)</th>
  * <th>Conteúdo (terminologia do banco)</th>
- * </thead> </tr>
+ * </tr>
+ * </thead>
+ * <tbody style="text-align:center">
  * <tr>
  * <td>20-23</td>
  * <td>4</td>
@@ -79,6 +83,7 @@ import org.jrimum.vallia.digitoverificador.TipoDeModulo;
  * <td>Número do título(máximo de 13 posições numéricas)</td>
  * <td>Número do banco - Número do título no banco</td>
  * </tr>
+ * </tbody>
  * </table>
  * 
  * @author <a href="http://gilmatryx.googlepages.com/">Gilmar P.S.L.</a>
@@ -130,9 +135,11 @@ class CLBancoReal extends AbstractCLBancoReal {
 	 * dígito, os dados <em><tt>{[NOSSO NÚMERO],[AGÊNCIA],[CONTA]}</tt></em> calculado pelos
 	 * critérios do Módulo 10.
 	 * </p>
-	 * <h5>Exemplo:</h5>
+	 * <h1>Exemplo:</h1>
 	 * 
-	 * <div align="center"> <table border="1" cellpadding="3" cellspacing="0">
+	 * <div style="text-align: center;"> 
+	 * <table border="1" cellpadding="3" cellspacing="0">
+	 * <caption>Cálculo do dígito da posição 31 do campo livre do Banco Real</caption>
 	 * <tr>
 	 * <td>Nosso Número</td>
 	 * <td>1234567890123</td>
@@ -147,9 +154,9 @@ class CLBancoReal extends AbstractCLBancoReal {
 	 * </tr>
 	 * </table></div>
 	 * 
-	 * @param nossoNumero
-	 * @param agencia
-	 * @param contaCorrente
+	 * @param nossoNumero Número do título (máximo de 13 posições numéricas)
+	 * @param agencia Código da agência (sem dígito)
+	 * @param contaCorrente Código da conta (sem dígito)
 	 * @return Dígito verficador calculado
 	 * 
 	 * @see org.jrimum.vallia.digitoverificador.Modulo

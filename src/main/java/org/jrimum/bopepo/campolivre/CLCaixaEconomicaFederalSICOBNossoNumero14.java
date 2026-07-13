@@ -42,8 +42,9 @@ import org.jrimum.utilix.Objects;
  * posições, deve seguir esta forma:
  * </p>
  * 
- * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" width="100%" id="campolivre">
- * <thead bgcolor="#DEDEDE">
+ * <table border="1" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: 1px solid #111111;" width="100%" id="campolivre">
+ * <caption>Campo Livre do Banco Caixa Econômica Federal para Cobrança Simples, Rápida e Sem Registro - SICOB</caption>
+ * <thead style="background-color: #DEDEDE;">
  * <tr>
  * <th>Posição</th>
  * <th>Tamanho</th>
@@ -93,6 +94,7 @@ import org.jrimum.utilix.Objects;
  * <td style="text-align:left;padding-left:10">Nosso Número do Cliente com 14
  * posições</td>
  * </tr>
+ * </tbody>
  * </table>
  * 
  * 
@@ -201,15 +203,15 @@ class CLCaixaEconomicaFederalSICOBNossoNumero14 extends AbstractCLCaixaEconomica
 	 * IllegalArgumentException}.
 	 * 
 	 * <p>
-	 * Motivo extraído do manual do banco: <br />
-	 * <br />
+	 * Motivo extraído do manual do banco: <br>
+	 * <br>
 	 * <i>Carteira Sem Registro Eletrônica com Nosso Número de 16 posições,
 	 * sendo que 14 destas posições são para livre uso pelo Cedente. Apenas
 	 * Clientes Cedentes com Código do Cedente na operação 870 podem operar com
 	 * a Cobrança Sem Registro com 16 posições de Nosso Número.</i>
 	 * </p>
 	 * 
-	 * @param titulo
+	 * @param titulo com os dados para construção do campo livre
 	 */
 	private void checkCarteiraSemRegistro(Titulo titulo) {
 		

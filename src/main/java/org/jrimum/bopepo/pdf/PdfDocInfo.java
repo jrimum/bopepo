@@ -105,7 +105,7 @@ public class PdfDocInfo {
 	/**
 	 * Apenas para uso interno.
 	 * 
-	 * @param info
+	 * @param info Informações sobre um documento
 	 */
 	private PdfDocInfo(Map<String, String> info) {
 
@@ -141,7 +141,7 @@ public class PdfDocInfo {
 	/**
 	 * Define o Título do documento.
 	 * 
-	 * @param title
+	 * @param title Título do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -157,7 +157,7 @@ public class PdfDocInfo {
 	/**
 	 * Define o Autor do documento.
 	 * 
-	 * @param author
+	 * @param author Autor do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -173,7 +173,7 @@ public class PdfDocInfo {
 	/**
 	 * Define o Assunto do documento.
 	 * 
-	 * @param subject
+	 * @param subject Assunto do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -189,7 +189,7 @@ public class PdfDocInfo {
 	/**
 	 * Define as Palavras-chave do documento.
 	 * 
-	 * @param keywords
+	 * @param keywords Palavras-chave do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
@@ -205,7 +205,7 @@ public class PdfDocInfo {
 	/**
 	 * Define o Software/Ferramenta de criação do documento.
 	 * 
-	 * @param creator
+	 * @param creator Software/Ferramenta de criação do documento
 	 * 
 	 * @return Esta instância após a operação
 	 */
